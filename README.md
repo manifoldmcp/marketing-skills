@@ -33,7 +33,7 @@ Signing in creates a workspace with free credits. The steps for each client are 
 - **[Google Maps](https://www.manifoldmcp.com/mcp/google-maps)**: who ranks for a local search, filtered lists of businesses, and full Business Profiles.
 - **[Reddit](https://www.manifoldmcp.com/mcp/reddit)**: posts, comments and communities, searched across Reddit or watched in one subreddit.
 - **Social**: accounts, posts, comments and transcripts on [TikTok](https://www.manifoldmcp.com/mcp/tiktok), [Instagram](https://www.manifoldmcp.com/mcp/instagram), [YouTube](https://www.manifoldmcp.com/mcp/youtube), [Facebook](https://www.manifoldmcp.com/mcp/facebook) and [LinkedIn](https://www.manifoldmcp.com/mcp/linkedin).
-- **Ad libraries**: the ads running on Meta, Google, TikTok and LinkedIn, by keyword, brand or advertiser.
+- **Ad libraries**: the ads running on Meta, Google, TikTok, LinkedIn and X, by keyword, brand or advertiser, with exact impressions for X ads served in the EU.
 - **Stores**: [Google Play](https://www.manifoldmcp.com/mcp/google-play) and [App Store](https://www.manifoldmcp.com/mcp/app-store) listings, reviews and charts, and [Amazon](https://www.manifoldmcp.com/mcp/amazon) and [Google Shopping](https://www.manifoldmcp.com/mcp/google-shopping) results, products, sellers and prices.
 - **[Companies and people](https://www.manifoldmcp.com/mcp/apollo)**: company and people search, and verified work emails.
 

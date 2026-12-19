@@ -19,7 +19,7 @@ No single source finds the competitive set. A company named by several independe
 | Search overlap (`seo_get_serp_competitors`, 10 credits for 100 rows) | Who takes the same Google results | Top rows are platforms and publishers. For pipedrive.com, 4 of the top 24 sold a CRM ([field notes](field-notes.md)) |
 | AI answers (`aeo_run_ai_answers`, 27 a prompt on five engines) | The shortlist engines hand a buyer who asks | `mentions[]` only detects the brands passed in `brands`; read each `answer` for the rest. Brands that recur across engines matter; one engine's long tail is noise |
 | Comparison searches (`seo_search_keywords` with "<rival> vs" as `seed`, 10) | Who buyers weigh against the best-known rival, and how often (`volume`) | A brand in several "vs" keywords is in the buyer's set whatever its own size |
-| Category ads (`ads_search_ads`, 1 a page per library) | Who pays for the category's words now | Only Facebook honours `active_only`; on LinkedIn and TikTok read `last_shown`, which LinkedIn often leaves empty |
+| Category ads (`ads_search_ads`, 1 a page per library) | Who pays for the category's words now | Only Facebook and X honour `active_only`; on LinkedIn and TikTok read `last_shown`, which LinkedIn often leaves empty |
 | Reddit (`reddit_search_posts` and `reddit_search_comments`, 1 each) | Who people actually switch to, and the indirect options ("we use a spreadsheet") | A ranked sample, never complete. Count names across threads |
 | A best-of list's headings (`seo_get_serp` then `seo_get_page`, 1 plus free) | The vendors a list ranks | Many lists are written by one of the vendors |
 

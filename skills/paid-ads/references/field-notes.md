@@ -2,6 +2,12 @@
 
 What Manifold has seen in its own runs of the ad library and search tools. Small samples: read them as evidence of what the fields contain and where they mislead, not as market shares. Newest first.
 
+## X's library on "crm" (19 December 2026)
+
+Inputs: `ads_search_ads` on X for "crm" (one page, no `country`, `active_only` off); `ads_search_advertisers` on X for "hubspot". 2 credits.
+
+**X (12 rows of 1,254).** All 12 were running and first shown 16 to 18 December, so the first page is the newest ads, not the longest-running: judge survival from an advertiser's own pull, not a keyword sweep. Every row had an exact `impressions` count (10,276 to 314,540) and `targeting` with age, places, interests and sometimes gender or language. `countries` listed only EU states: a HubSpot ad aimed at the US, UK, Canada, Australia, New Zealand and Ireland showed Ireland alone, so the counts are EU delivery. Eight of the 12 were HubSpot's tests of one offer (a free AI agent grader), each numbered Ad1 to Ad8 in its `utm_campaign`, which shows a creative test in progress. `headline` was an empty character on HubSpot's image ads; read `body`. `ads_search_advertisers` returned HubSpot with 8 ads.
+
 ## One category across four libraries (15 October 2026)
 
 Inputs: "crm software" with `ads_search_ads` on Meta, TikTok and LinkedIn (one page each, no `country`, `active_only` off); `ads_get_advertiser_ads` on Google for pipedrive.com with `country: "US"` (one page); `ads_get_ad` on two ads per library; `seo_get_serp` on "pipedrive" (desktop and mobile), "hubspot pricing", "crm software" and "car insurance quotes" (desktop); `seo_get_keyword_metrics` on six brand and category terms. 23 credits.

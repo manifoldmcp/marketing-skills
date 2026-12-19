@@ -56,4 +56,4 @@ Open the one the question needs.
 
 - The same work on other networks: [linkedin](../linkedin/SKILL.md), [youtube](../youtube/SKILL.md), [tiktok](../tiktok/SKILL.md), [instagram](../instagram/SKILL.md), [facebook](../facebook/SKILL.md), [reddit](../reddit/SKILL.md).
 - Paying or vetting accounts to post for the brand: [creators](../creators/SKILL.md). What others say about the brand: [brand-monitoring](../brand-monitoring/SKILL.md).
-- A rival beyond its X feed: [competitor-intel](../competitor-intel/SKILL.md). Ads on X: [paid-ads](../paid-ads/SKILL.md). Which channels to bet on, and turning one piece into many: [growth-strategy](../growth-strategy/SKILL.md). How AI engines name brands: [ai-search](../ai-search/SKILL.md).
+- A rival beyond its X feed: [competitor-intel](../competitor-intel/SKILL.md). The ads a brand runs on X, with exact impressions (`ads_get_advertiser_ads` with `platform: "x"` and its @handle): [paid-ads](../paid-ads/SKILL.md). Which channels to bet on, and turning one piece into many: [growth-strategy](../growth-strategy/SKILL.md). How AI engines name brands: [ai-search](../ai-search/SKILL.md).

@@ -48,7 +48,7 @@ Marketing data tools that look things up:
 - Your own Google Search Console, Bing Webmaster Tools and Google Analytics data, once connected, and sitemap and URL submission
 - Google Maps: local rankings, lists of businesses and Business Profiles
 - Reddit, TikTok, Instagram, YouTube, Facebook and LinkedIn: accounts, posts, comments and transcripts
-- Ad libraries: the ads running on Meta, Google, TikTok and LinkedIn
+- Ad libraries: the ads running on Meta, Google, TikTok, LinkedIn and X
 - Stores: Google Play and App Store listings, Amazon and Google Shopping products and prices
 - Companies and people: company search, people search, and verified work emails
 
