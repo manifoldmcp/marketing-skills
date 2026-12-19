@@ -15,7 +15,7 @@ Ask in one message; use the default and say so for anything unanswered.
 
 ## Baseline (about 78 credits for the user and three competitors)
 
-- **Where each brand advertises:** `ads_get_advertiser_ads` on Meta, TikTok (Europe only), LinkedIn and Google per brand, 1 credit each for the first page. Per library: ads running, long-runners ([winners](ad-libraries.md#winners-what-run-length-means)).
+- **Where each brand advertises:** `ads_get_advertiser_ads` on Meta, TikTok (Europe only), LinkedIn, Google and X per brand, 1 credit each for the first page. Per library: ads running, long-runners ([winners](ad-libraries.md#winners-what-run-length-means)).
 - **Who buys search clicks:** `seo_get_traffic_estimates` with the four domains in one call (52 credits). `paid_traffic` is a modelled estimate of search ad clicks, not spend: rank competitors with it, never set a budget from it.
 - **What a click costs:** `seo_search_keywords` on the category (10 credits). Real volume on buying terms means demand to capture with search.
 - **Gaps (about 13 more):** `ads_get_ad` on the ten longest-running competitor ads for the angles everyone uses and the ones nobody does; a category sweep on Meta and TikTok for ad rivals the user did not name.

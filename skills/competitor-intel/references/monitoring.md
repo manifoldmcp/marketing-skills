@@ -35,4 +35,4 @@ A change table: competitor, channel, what changed, the detail (headline, offer, 
 
 ## Without the connector
 
-Bookmark each rival's page in the Meta, LinkedIn and TikTok ad libraries and the Google Ads Transparency Center, follow their social accounts, and check their home and pricing pages weekly; log what is new by hand. Search traffic cannot be watched without a tool.
+Bookmark each rival's page in the Meta, LinkedIn, TikTok and X ad libraries and the Google Ads Transparency Center, follow their social accounts, and check their home and pricing pages weekly; log what is new by hand. Search traffic cannot be watched without a tool.
