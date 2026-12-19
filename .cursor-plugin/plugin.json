@@ -1,11 +1,11 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "manifold",
-  "version": "1.0.1797686955",
+  "version": "1.0.1797701223",
   "description": "The free marketing data connector for AI agents, with marketing skills that run on it. Search and scrape Instagram posts and viral reels, TikTok videos, trends and hooks, YouTube videos, transcripts and comments, Reddit threads and subreddits. Keyword research, rankings, backlinks, Search Console, Google Analytics, Google Maps, AI visibility in ChatGPT and Perplexity, the Meta, Google, TikTok, LinkedIn and X ad libraries, influencers, leads and emails. One sign-in, no account with each platform.",
   "author": {
     "name": "Manifold",
-    "email": "jesse@manifoldmcp.com",
+    "email": "support@manifoldmcp.com",
     "url": "https://www.manifoldmcp.com"
   },
   "homepage": "https://www.manifoldmcp.com",
