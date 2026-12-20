@@ -13,14 +13,17 @@ A remote MCP server over Streamable HTTP, with OAuth sign-in. [Manifold](https:/
 | Client | How |
 |--------|-----|
 | Claude | Customize, then Connectors: add a custom connector, paste the URL and sign in. |
-| Claude Code | `claude mcp add --transport http manifold https://mcp.manifoldmcp.com/mcp`, then `/mcp` to sign in. |
 | ChatGPT | Open the [Manifold app in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6abd5e68b948819184d045610655ab8b) and click Connect. Then sign in. |
-| Codex | `codex mcp add manifold --url https://mcp.manifoldmcp.com/mcp`, then `codex mcp login manifold` to sign in. |
-| Cursor | [Add to Cursor](https://cursor.com/install-mcp?name=manifold&config=eyJ1cmwiOiJodHRwczovL21jcC5tYW5pZm9sZG1jcC5jb20vbWNwIn0%3D), or paste the URL in the MCP section of Cursor Settings. |
-| Gemini CLI | `gemini mcp add --transport http manifold https://mcp.manifoldmcp.com/mcp`, then `/mcp auth manifold` to sign in. |
 | Grok | Settings, then Connectors: add a connector, paste the URL and sign in. |
 | Grok Bot | Paste to the bot: `Add the Manifold MCP server as a plugin: https://mcp.manifoldmcp.com/mcp.` |
+| Codex | `codex mcp add manifold --url https://mcp.manifoldmcp.com/mcp`, then `codex mcp login manifold` to sign in. |
+| Claude Code | `claude mcp add --transport http manifold https://mcp.manifoldmcp.com/mcp`, then `/mcp` to sign in. |
 | OpenCode | Run `opencode mcp add`, choose Remote and paste the URL. |
+| Muse | Paste in a new chat: `Create a custom connector for the Manifold remote MCP server at https://mcp.manifoldmcp.com/mcp, then connect to it and sign in.` |
+| Hermes Agent | `hermes mcp add manifold --url https://mcp.manifoldmcp.com/mcp --auth oauth`, then `hermes mcp login manifold` to sign in. |
+| ChatGPT dots | Connect the [Manifold app in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6abd5e68b948819184d045610655ab8b), then turn it on for your dot. |
+| Cursor | [Add to Cursor](https://cursor.com/install-mcp?name=manifold&config=eyJ1cmwiOiJodHRwczovL21jcC5tYW5pZm9sZG1jcC5jb20vbWNwIn0%3D), or paste the URL in the MCP section of Cursor Settings. |
+| Gemini CLI | `gemini mcp add --transport http manifold https://mcp.manifoldmcp.com/mcp`, then `/mcp auth manifold` to sign in. |
 | Any other MCP client | Add the URL as a remote MCP server. |
 
 Signing in creates a workspace with free credits. The steps for each client are at https://www.manifoldmcp.com/docs/clients. To add the marketing skills as well, install the plugin: see [Marketing skills](#marketing-skills).
@@ -28,7 +31,7 @@ Signing in creates a workspace with free credits. The steps for each client are 
 ## What your agent can look up
 
 - **[Google search](https://www.manifoldmcp.com/mcp/seo)**: keyword ideas, volumes and difficulty, rankings, results pages, backlinks, competitors, traffic estimates and a technical crawl.
-- **[AI answers](https://www.manifoldmcp.com/mcp/ai-visibility)**: what ChatGPT, Claude, Gemini, Perplexity and Google's AI answers say for a prompt, which brands they name and which pages they cite, and whether a site is ready for them.
+- **[AI answers](https://www.manifoldmcp.com/mcp/ai-visibility)**: what Claude, ChatGPT, Gemini, Perplexity and Google's AI answers say for a prompt, which brands they name and which pages they cite, and whether a site is ready for them.
 - **Search Console and Google Analytics**: your own [Google Search Console](https://www.manifoldmcp.com/mcp/search-console), [Bing Webmaster Tools](https://www.manifoldmcp.com/mcp/bing-webmaster-tools) and [Google Analytics](https://www.manifoldmcp.com/mcp/google-analytics) data once you connect them, and sitemap and URL submission.
 - **[Google Maps](https://www.manifoldmcp.com/mcp/google-maps)**: who ranks for a local search, filtered lists of businesses, and full Business Profiles.
 - **[Reddit](https://www.manifoldmcp.com/mcp/reddit)**: posts, comments and communities, searched across Reddit or watched in one subreddit.
@@ -142,7 +145,7 @@ One skill per area of marketing, named for the area. The library is flat, so ins
 
 | Skill | What it does |
 |-------|--------------|
-| [`ai-search`](skills/ai-search/) | What gets a brand named and cited in ChatGPT, Claude, Gemini, Perplexity and Google's AI answers now, what tested as doing nothing, and how to measure it without fooling yourself. |
+| [`ai-search`](skills/ai-search/) | What gets a brand named and cited in Claude, ChatGPT, Gemini, Perplexity and Google's AI answers now, what tested as doing nothing, and how to measure it without fooling yourself. |
 
 ### Links and PR
 
@@ -235,7 +238,7 @@ The same marketplace lists smaller plugins for one job each. Each carries the sk
 | [Influencers by Manifold](plugins/manifold-influencers/) | `/plugin install manifold-influencers@manifold` | Finding, vetting and briefing creators on TikTok, Instagram and YouTube |
 | [SEO by Manifold](plugins/manifold-seo/) | `/plugin install manifold-seo@manifold` | Keyword research, rankings, backlinks, site audits, local SEO, Search Console and Google Analytics |
 | [Reddit by Manifold](plugins/manifold-reddit/) | `/plugin install manifold-reddit@manifold` | Reddit research, threads worth answering and customer pain points |
-| [AI Search by Manifold](plugins/manifold-ai-search/) | `/plugin install manifold-ai-search@manifold` | Getting named and cited in ChatGPT, Claude, Gemini, Perplexity and AI Overviews |
+| [AI Search by Manifold](plugins/manifold-ai-search/) | `/plugin install manifold-ai-search@manifold` | Getting named and cited in Claude, ChatGPT, Gemini, Perplexity and AI Overviews |
 
 ## Credits
 
