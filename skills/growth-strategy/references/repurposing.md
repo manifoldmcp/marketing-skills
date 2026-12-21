@@ -16,7 +16,7 @@ A source that did worse than the account's median rarely does better elsewhere; 
 
 ## Reading the source
 
-- **Video:** `youtube_get_transcript`, `tiktok_get_transcript`, `instagram_get_transcript` or `facebook_get_transcript` (1 each, cached 30 days). The text comes whole, without timestamps, so mark clips by their opening and closing words. `NoData` means no speech was kept: on TikTok retry with `ai_fallback: true` (11 credits, videos up to 2 minutes); elsewhere ask for a transcript. Instagram transcribes reels up to two minutes and refuses longer ones.
+- **Video:** `youtube_get_transcript`, `tiktok_get_transcript`, `instagram_get_transcript` or `facebook_get_transcript` (1 each, cached 30 days). The text comes whole, without timestamps, so mark clips by their opening and closing words. `NoData` means no speech was kept: on TikTok retry with `ai_fallback: true` (11 credits, videos up to 2 minutes); elsewhere ask for a transcript. Instagram reels over two minutes need `max_minutes`, at 10 credits per started minute.
 - **Post:** `linkedin_get_post` or `twitter_get_tweet` (1): text and engagement together, text cut at 2,000 characters.
 - **A blog post** only if the user pastes it or the host can open the page; no Manifold tool reads a page's body text.
 - A transcript is speech only. On-screen text, slides and demos are missing, so a clip that depends on the visuals needs the user's check.
