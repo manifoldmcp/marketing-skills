@@ -21,7 +21,7 @@ Keep authors with two or more product-style videos, or one strong one (a clear d
 
 ## Judging craft
 
-- **Hear them.** `tiktok_get_transcript` or `instagram_get_transcript` on one product video each for the top ten (1 credit; Instagram covers reels up to two minutes). A maker who opens with a hook, names the problem, shows the product working and ends with a verdict can make an ad. One who talks for twenty seconds before the product appears cannot.
+- **Hear them.** `tiktok_get_transcript` or `instagram_get_transcript` on one product video each for the top ten (1 credit; an Instagram reel over two minutes costs 10 per started minute, with `max_minutes`). A maker who opens with a hook, names the problem, shows the product working and ends with a verdict can make an ad. One who talks for twenty seconds before the product appears cannot.
 - **Length:** `duration_s` of 15 to 60 seconds is ad length.
 - **Views on their own posts are a weak signal here.** A 3K-follower creator with tight 30-second reviews beats a 200K creator who rambles.
 - **Buying questions** in the comments of their own "made me buy it" video show they can sell. Mark those rows.

@@ -33,7 +33,7 @@ How the `instagram_*` tools behave, what their fields really hold, and how to tu
 - **`created_at` is UTC.** Convert to the audience's time zone before reading posting days or hours.
 - **Comments come newest first,** 15 to a page, not by likes. Ranking by likes ranks only what was pulled; for the most-liked comments on a busy post, pull several pages.
 - **Comment-for-DM and giveaway posts inflate comments.** "Comment RECIPE and I'll send it" reels can carry as many comments as likes. Count those keyword comments as demand for the offer, then leave the post out of comment-based medians.
-- **Transcripts:** `NoData` means no speech (music and text on screen) and is charged. A reel over two minutes returns `InvalidTarget` at no charge; do not retry it, and read its caption instead. Pass `language` for multilingual reels.
+- **Transcripts:** `NoData` means no speech (music and text on screen) and is charged. A reel over two minutes returns `InvalidTarget` at no charge with the `max_minutes` that transcribes it and its price (10 credits per started minute): ask before spending it on several, or read the caption instead. Pass `language` for multilingual reels.
 - **Hashtag search** takes one tag (no free text, no sort), returns posts in Instagram's own order (neither newest nor most viewed), and sees only posts that carry the tag; many top reels carry none. Read the niche's real tags off the captions of the first results; broad tags (#reels, #explore, #love) are noise. Since the five-hashtag cap (December 2025) captions carry fewer tags, so every tag search covers less.
 - **A wrong handle** returns `NoData` on the profile: fix it before paying for listings. An empty reels listing on a live account means it posts no reels.
 
