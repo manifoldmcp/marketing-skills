@@ -10,7 +10,7 @@ What the `facebook_*` tools can and cannot see, what their fields really hold, a
 | What does the page post, how often, what gets a response? | `facebook_get_posts` | 1 credit a call, about 3 posts a call |
 | One post's shares, views and length | `facebook_get_post` | 1 credit; the only source of shares, reel views and duration |
 | What people replied | `facebook_get_comments` | 1 credit a call, 10 top-level comments a call |
-| What a video or reel says | `facebook_get_transcript` | 1 credit, cached 30 days |
+| What a video or reel says | `facebook_get_transcript` | 1 credit, or 10 per started minute with `max_minutes` over two minutes; cached 30 days |
 | What a public group talks about | `facebook_get_group_posts` (the group `url`) | 1 credit a call, 3 to 5 posts a call |
 | Which groups and threads exist on a topic | `seo_get_serp` | Google indexes public group threads; there is no Facebook search tool |
 | What the page pays to run | `ads_get_advertiser_ads` with `platform: "facebook"` | the ads themselves belong to [paid-ads](../../paid-ads/SKILL.md) |

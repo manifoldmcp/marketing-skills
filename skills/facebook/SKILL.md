@@ -52,7 +52,7 @@ Open the one the question needs.
 - **One post:** `facebook_get_post` is the only source of `shares`, reel `views` and `duration_s`; listings leave them null. Read them on the shortlist, never as medians from a listing.
 - **Comments:** `facebook_get_comments`, 10 top-level comments a call; replies are counted, not returned.
 - **Groups:** `facebook_get_group_posts` for a public group's pace (3 to 5 posts a call, newest first, no keyword filter); `seo_get_serp` to find group threads on a topic, then `facebook_get_post` and `facebook_get_comments` on each. Private groups return nothing and still cost 1 credit.
-- **Videos:** `facebook_get_transcript`, speech only, auto-generated, cached 30 days; burned-in text is not in it.
+- **Videos:** `facebook_get_transcript` (1 credit; a video over two minutes needs `max_minutes`, 10 credits per started minute), speech only, auto-generated, cached 30 days; burned-in text is not in it.
 - **Read the data right:** `media` is only video or text (images read as text); `is_ad` and `verified` are always null, so find boosted posts by matching ad `body` text to organic first lines; nulls are unpublished, not zero; leave giveaways out of medians. Full notes in [data](references/data.md).
 - **Never post, comment, react, join a group or message anyone,** and never turn commenters or group members into a list of people. Deliver tables and plans the user acts on.
 
