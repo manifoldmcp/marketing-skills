@@ -10,7 +10,7 @@ Which sources ChatGPT, Gemini, Google's AI Overviews and AI Mode use when they r
 
 - **Google AI Overviews and AI Mode lean on the Business Profile.** Across 1,967,762 citations for 1,355 locations in the US, UK and Australia (five prompts at nine points per location), the Business Profile was 28.6% of all citations and Yelp 9.5%, the largest non-Google source; Facebook and Tripadvisor followed on Google's engines (BrightLocal, August 2026). AI Mode drew on the most sources (81,817 domains). In Steady Demand's 7,990-query study (vendor, August 2026), 79.8% of AI Mode's local-intent citations went to Google Maps listings and 19.7% to business sites, while AI Overviews sent 73.5% of their local citations to business sites.
 - **ChatGPT leans on Yelp and directories.** In the same BrightLocal data Yelp appeared in about 80% of ChatGPT's local answers, followed by Tripadvisor, OpenTable, BBB and Angi; Apple's listings were cited only about 600 times. In our runs the ChatGPT app cited best-of lists (Expertise, Best Pick Reports, a local awards site) for "best plumber in Austin" and retrieved health directories (Zocdoc, Healthgrades, WebMD, Yellow Pages) for "dentist near me" ([field notes](field-notes.md)). OpenAI has not said where its local map cards come from.
-- **Gemini answers from Google Maps.** In our runs every Gemini citation was a Google Maps listing (16 of 16, three cities, plus 20 of 20 in October tests recorded in the [facebook](../../facebook/SKILL.md) skill). For a "near me" prompt at a ZIP code it named the three businesses in that ZIP's local pack plus two more, all within about 3 miles, with distances. For Gemini the profile is the page.
+- **Gemini answers from Google Maps.** In our runs every Gemini citation was a Google Maps listing (16 of 16, three cities, plus 20 of 20 in October tests recorded in the `facebook` (not in this plugin) skill). For a "near me" prompt at a ZIP code it named the three businesses in that ZIP's local pack plus two more, all within about 3 miles, with distances. For Gemini the profile is the page.
 - **Brand-owned pages win local and brand questions.** Yext (6.8M citations, ChatGPT, Gemini and Perplexity, October 2025; vendor) found 86% of local citations came from sources brands control, 44% websites and 42% listings, with Reddit-style forums at 2% once location and intent were applied. A business site with a page per service and location is cited for unbranded objective questions; listings and reviews for "best" and branded ones.
 
 ## Few are named
@@ -27,7 +27,7 @@ On "service in town" searches the local pack still dominates: AI Overviews appea
 
 - **The profile, complete and current**, for Gemini and AI Mode ([Business Profile](business-profile.md)).
 - **Yelp and the trade's main directory**, claimed and consistent, for ChatGPT. Check which directories the engines cite for the user's own prompts before claiming dozens.
-- **Local best-of lists and press** (the survey's top AI factor): find the lists the engines cite in the user's answers, then pursue inclusion as [digital-pr](../../digital-pr/SKILL.md) describes. Never pay for an undisclosed placement.
+- **Local best-of lists and press** (the survey's top AI factor): find the lists the engines cite in the user's answers, then pursue inclusion as `digital-pr` (not in this plugin) describes. Never pay for an undisclosed placement.
 - **A page per service and per location on the site**, stating services, areas, prices and hours in plain text.
 - **Reviews,** in volume and recent ([reviews](reviews.md)).
 

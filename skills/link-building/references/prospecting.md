@@ -4,7 +4,7 @@ Where to find sites worth asking for a link, which kinds of link still work, and
 
 ## What works now
 
-- **Digital PR is what practitioners rate highest.** In Editorial.link's March 2026 survey of 518 SEOs, 48.6% named digital PR the most effective tactic, guest posting 16%, linkable assets 12%. In BuzzStream's 2026 survey of digital PR teams, 85.8% said links are what digital PR does best and data-led stories were the most used tactic (95.9%). A survey of opinions, not of outcomes, but consistent across vendors. Campaign work belongs to [digital-pr](../../digital-pr/SKILL.md); this reference covers the asks that need no story.
+- **Digital PR is what practitioners rate highest.** In Editorial.link's March 2026 survey of 518 SEOs, 48.6% named digital PR the most effective tactic, guest posting 16%, linkable assets 12%. In BuzzStream's 2026 survey of digital PR teams, 85.8% said links are what digital PR does best and data-led stories were the most used tactic (95.9%). A survey of opinions, not of outcomes, but consistent across vendors. Campaign work belongs to `digital-pr` (not in this plugin); this reference covers the asks that need no story.
 - **Pages competitors earn links with are the template.** Group a competitor's links by the page they point to: when the most-linked pages are a free tool, a data study or a glossary, outreach alone will not match them; the plan needs one asset of that kind.
 - **Sites that link to two or more competitors and not to the user** are the most likely to link to the user. They already cover the category and link out in it.
 - **Page-one results for a keyword** already cover the topic, so a short, precise list with a pitch that writes itself.

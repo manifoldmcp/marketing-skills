@@ -12,9 +12,9 @@ A creative brief tells whoever makes the user's ads (a designer, a video editor,
 ## Evidence, best first
 
 1. **The user's own ads with results.** Their best ad beats any competitor's. Ask for it, and its numbers, first.
-2. **Customer words.** The best hooks are a customer's sentence, not a marketer's: reviews, support tickets, sales calls, Reddit threads. Finding and mining them belongs to [voice-of-customer](../../voice-of-customer/SKILL.md).
+2. **Customer words.** The best hooks are a customer's sentence, not a marketer's: reviews, support tickets, sales calls, Reddit threads. Finding and mining them belongs to `voice-of-customer` (not in this plugin).
 3. **Proven ads in the category.** The long-runners from [competitor ads](competitor-ads.md), read as in [reading an ad](ad-libraries.md#reading-an-ad): the hook, the angle, the proof (a number, a review, a demo, a before and after), the offer, the CTA, and what happens in the first three seconds as far as the transcript shows it.
-4. **Organic hooks in the niche.** What holds attention on TikTok or Reels carries over to ads there: [tiktok](../../tiktok/SKILL.md), [instagram](../../instagram/SKILL.md).
+4. **Organic hooks in the niche.** What holds attention on TikTok or Reels carries over to ads there: `tiktok` (not in this plugin), `instagram` (not in this plugin).
 
 Without a swipe file in hand, a small sweep costs about 24 credits: two keywords at three list pages, ten ads read, eight transcripts.
 
@@ -43,7 +43,7 @@ For each: the insight in one line with the quote behind it, three hooks, the one
 - Before and after images in health and weight loss.
 - On Meta, any line that asserts the viewer's personal traits ("Are you in debt?"). Meta has also limited US health and wellness advertisers' optimisation for lower-funnel conversion events since early 2025 (as widely reported then); check the account's restrictions before briefing a conversion campaign there.
 - Another brand's footage, claims or lines. Take the structure only.
-- Creator content used as an ad needs usage rights in writing; that brief belongs to [creators](../../creators/SKILL.md).
+- Creator content used as an ad needs usage rights in writing; that brief belongs to `creators` (not in this plugin).
 
 ## Judgment
 

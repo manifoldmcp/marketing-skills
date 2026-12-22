@@ -1,6 +1,6 @@
 # Finding a contact at a site
 
-How to find the person who can add a link, a list entry or a correction at any website, and prove the address works. This is the one copy of these steps: AI citations, digital PR, lists, creators and every link job here use it. Rules on personal data and email verification in general live in [outbound](../../outbound/SKILL.md). Checked October 2026.
+How to find the person who can add a link, a list entry or a correction at any website, and prove the address works. This is the one copy of these steps: AI citations, digital PR, lists, creators and every link job here use it. Rules on personal data and email verification in general live in `outbound` (not in this plugin). Checked October 2026.
 
 ## Who to look for
 

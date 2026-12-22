@@ -24,7 +24,7 @@ Ask in one message; use the default and say so for anything unanswered.
 
 - **Platform:** search first when the baseline found demand; Meta or TikTok first when the product must be shown; LinkedIn only when a deal carries clicks at several times Meta's price ([platforms](platforms.md#choosing-between-them)). One platform under about $5,000 a month.
 - **Events:** weekly budget ÷ allowable cost per result under about 50 means optimising for an earlier event than the purchase on Meta.
-- **The tactics that fit the numbers:** a keyword list when buying terms have volume ([Google search ads](google-search-ads.md)); a brand check when the user has branded volume ([brand bidding](brand-bidding.md)); competitor reads when they keep ads running 30 days or more ([competitor ads](competitor-ads.md)); always a brief before the first social ad ([ad briefs](ad-brief.md)); creators when the team cannot film ([creators](../../creators/SKILL.md)); ChatGPT or AI Mode only as a later test ([AI answer ads](ai-answer-ads.md)).
+- **The tactics that fit the numbers:** a keyword list when buying terms have volume ([Google search ads](google-search-ads.md)); a brand check when the user has branded volume ([brand bidding](brand-bidding.md)); competitor reads when they keep ads running 30 days or more ([competitor ads](competitor-ads.md)); always a brief before the first social ad ([ad briefs](ad-brief.md)); creators when the team cannot film (`creators` (not in this plugin)); ChatGPT or AI Mode only as a later test ([AI answer ads](ai-answer-ads.md)).
 - A category with no advertisers in any library is a warning as often as an opening. Search demand with no ads is an opening; no demand and no ads is a hard market to buy.
 
 ## The 30-60-90 days
@@ -45,4 +45,4 @@ Give each period an owner and three first actions for this week. Keep the plan t
 
 ## Deliver
 
-One document: the inputs with defaults marked, the baseline table (brand against libraries: ads running, long-runners, `paid_traffic`), the category's click prices with the bid range, the gaps in three lines each, the chosen tactics and why, the 30-60-90 table, and three first actions. Where paid fits among all channels belongs to [growth-strategy](../../growth-strategy/SKILL.md).
+One document: the inputs with defaults marked, the baseline table (brand against libraries: ads running, long-runners, `paid_traffic`), the category's click prices with the bid range, the gaps in three lines each, the chosen tactics and why, the 30-60-90 table, and three first actions. Where paid fits among all channels belongs to `growth-strategy` (not in this plugin).

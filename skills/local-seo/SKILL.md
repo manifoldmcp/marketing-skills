@@ -59,6 +59,6 @@ Open the one the question needs.
 ## Related skills
 
 - Organic rankings for the site, location pages and Search Console: [seo](../seo/SKILL.md). Crawl and indexing problems: [technical-seo](../technical-seo/SKILL.md).
-- AI answers beyond local, measurement noise and wrong facts: [ai-search](../ai-search/SKILL.md). Local press, best-of lists and links: [digital-pr](../digital-pr/SKILL.md) and [link-building](../link-building/SKILL.md).
-- Pitching, onboarding and reporting to local clients: [agency](../agency/SKILL.md). Finding the owner's email and the rules for contacting them: [outbound](../outbound/SKILL.md).
-- What reviews say about customers' needs: [voice-of-customer](../voice-of-customer/SKILL.md). The town's Facebook groups and the page: [facebook](../facebook/SKILL.md). Local Services Ads and Maps ads: [paid-ads](../paid-ads/SKILL.md). Chains and rivals beyond the pack: [competitor-intel](../competitor-intel/SKILL.md).
+- AI answers beyond local, measurement noise and wrong facts: [ai-search](../ai-search/SKILL.md). Local press, best-of lists and links: `digital-pr` (not in this plugin) and [link-building](../link-building/SKILL.md).
+- Pitching, onboarding and reporting to local clients: `agency` (not in this plugin). Finding the owner's email and the rules for contacting them: `outbound` (not in this plugin).
+- What reviews say about customers' needs: `voice-of-customer` (not in this plugin). The town's Facebook groups and the page: `facebook` (not in this plugin). Local Services Ads and Maps ads: [paid-ads](../paid-ads/SKILL.md). Chains and rivals beyond the pack: [competitor-intel](../competitor-intel/SKILL.md).

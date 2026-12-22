@@ -57,7 +57,7 @@ Open the one the question needs.
 
 ## Related skills
 
-- Creators who make the ads, UGC and Spark Ads rights: [creators](../creators/SKILL.md). Organic posts on the same platforms: [tiktok](../tiktok/SKILL.md), [instagram](../instagram/SKILL.md), [facebook](../facebook/SKILL.md), [linkedin](../linkedin/SKILL.md), [youtube](../youtube/SKILL.md).
-- A competitor beyond its ads, and a recurring watch of its new ones: [competitor-intel](../competitor-intel/SKILL.md). Customer words for hooks: [voice-of-customer](../voice-of-customer/SKILL.md).
-- Whether paid belongs in the mix at all: [growth-strategy](../growth-strategy/SKILL.md). Organic keywords and comparison pages: [seo](../seo/SKILL.md). The unpaid answer in ChatGPT and Google's AI: [ai-search](../ai-search/SKILL.md). Ads research for a prospect: [agency](../agency/SKILL.md).
-- Shopping ads and product feeds: [google-shopping](../google-shopping/SKILL.md). Sponsored products on Amazon: [amazon](../amazon/SKILL.md). Apple Ads and store search: [app-store](../app-store/SKILL.md).
+- Creators who make the ads, UGC and Spark Ads rights: `creators` (not in this plugin). Organic posts on the same platforms: `tiktok` (not in this plugin), `instagram` (not in this plugin), `facebook` (not in this plugin), `linkedin` (not in this plugin), `youtube` (not in this plugin).
+- A competitor beyond its ads, and a recurring watch of its new ones: [competitor-intel](../competitor-intel/SKILL.md). Customer words for hooks: `voice-of-customer` (not in this plugin).
+- Whether paid belongs in the mix at all: `growth-strategy` (not in this plugin). Organic keywords and comparison pages: [seo](../seo/SKILL.md). The unpaid answer in ChatGPT and Google's AI: [ai-search](../ai-search/SKILL.md). Ads research for a prospect: `agency` (not in this plugin).
+- Shopping ads and product feeds: `google-shopping` (not in this plugin). Sponsored products on Amazon: `amazon` (not in this plugin). Apple Ads and store search: `app-store` (not in this plugin).

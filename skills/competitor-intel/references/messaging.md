@@ -31,4 +31,4 @@ Default cost: about 14 credits a competitor, 56 for four plus 14 for the user's 
 
 ## Deliver
 
-One row per competitor with the user last: category claimed, buyer named, how engines describe it, promise (the `h1`, quoted with its URL), proof, call to action, offer in ads, pricing model with entry price, the source of each price (read by the host, pasted, or "not read") and its date. Below it, the table-stakes claims and the open claims. Turning the open claims into positioning is [voice-of-customer](../../voice-of-customer/SKILL.md); comparison pages are [seo](../../seo/SKILL.md).
+One row per competitor with the user last: category claimed, buyer named, how engines describe it, promise (the `h1`, quoted with its URL), proof, call to action, offer in ads, pricing model with entry price, the source of each price (read by the host, pasted, or "not read") and its date. Below it, the table-stakes claims and the open claims. Turning the open claims into positioning is `voice-of-customer` (not in this plugin); comparison pages are [seo](../../seo/SKILL.md).

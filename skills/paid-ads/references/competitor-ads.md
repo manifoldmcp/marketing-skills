@@ -49,7 +49,7 @@ Add 1 credit for each ad read with `ads_get_ad` where a row has no text. Never p
 
 - The same offer across every ad is the advertiser's core offer; an offer in one ad is a test. A gated report or demo offer that keeps running says what the category's buyers trade their details for.
 - An agency, reseller, affiliate or creator advertising for the competitor shows under its own name. Check `destination_url` before counting an ad as the competitor's.
-- On TikTok an ad with no transcript and no text is a row with dates only: count it for survival, never guess its angle from the cover image. Ads that look like organic posts often win there; compare with the niche's top organic videos ([tiktok](../../tiktok/SKILL.md)) before briefing a produced spot.
+- On TikTok an ad with no transcript and no text is a row with dates only: count it for survival, never guess its angle from the cover image. Ads that look like organic posts often win there; compare with the niche's top organic videos (`tiktok` (not in this plugin)) before briefing a produced spot.
 - No ads found: try another spelling, the page or company id, the parent brand, a product's own page, or another region's Google account.
 - Proven angles are table stakes. The user's ads need them plus something the category does not say yet, which comes from customer language ([ad briefs](ad-brief.md)).
 - Everything about a competitor beyond its ads, and a weekly watch for new ones, belongs to [competitor-intel](../../competitor-intel/SKILL.md).

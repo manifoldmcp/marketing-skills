@@ -64,7 +64,7 @@ Open the one the question needs.
 
 - Crawl errors, indexing, a traffic drop to diagnose, a migration: [technical-seo](../technical-seo/SKILL.md).
 - Being named and cited in AI Overviews, AI Mode and chat answers: [ai-search](../ai-search/SKILL.md).
-- Links to the pages that need them, and getting onto third-party lists: [link-building](../link-building/SKILL.md), [digital-pr](../digital-pr/SKILL.md).
+- Links to the pages that need them, and getting onto third-party lists: [link-building](../link-building/SKILL.md), `digital-pr` (not in this plugin).
 - Who the competitors are and their current prices and claims: [competitor-intel](../competitor-intel/SKILL.md). Bidding on keywords in Google Ads: [paid-ads](../paid-ads/SKILL.md).
-- A calendar across channels and social content ideas: [growth-strategy](../growth-strategy/SKILL.md). A weekly report for a client: [agency](../agency/SKILL.md).
-- A business that serves an area, Maps and the local pack: [local-seo](../local-seo/SKILL.md). Products in Google Shopping and free listings: [google-shopping](../google-shopping/SKILL.md).
+- A calendar across channels and social content ideas: `growth-strategy` (not in this plugin). A weekly report for a client: `agency` (not in this plugin).
+- A business that serves an area, Maps and the local pack: [local-seo](../local-seo/SKILL.md). Products in Google Shopping and free listings: `google-shopping` (not in this plugin).

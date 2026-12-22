@@ -29,8 +29,8 @@ Pick two or three, cheapest per link first, and say which number justified each.
 | Press, reviews, podcasts or guest appearances exist | Turn mentions into links | [Unlinked mentions](unlinked-mentions.md) |
 | 30+ intersect domains above the floors | Outreach to sites that link to competitors | [Prospecting](prospecting.md) |
 | "best X" or "X alternatives" keywords with publisher lists on page one | Get onto lists that rank | [Prospecting](prospecting.md#lists-that-rank-on-google) |
-| Competitors' most-linked pages are tools, studies or data | One linkable asset, then digital PR | [digital-pr](../../digital-pr/SKILL.md) |
-| Competitors' links carry affiliate parameters, or review sites rank for competitor names | Affiliate and partner programme | [creators](../../creators/SKILL.md) |
+| Competitors' most-linked pages are tools, studies or data | One linkable asset, then digital PR | `digital-pr` (not in this plugin) |
+| Competitors' links carry affiliate parameters, or review sites rank for competitor names | Affiliate and partner programme | `creators` (not in this plugin) |
 | The goal is AI answers, not Google | Sources the engines cite, chosen by citation | [ai-search](../../ai-search/SKILL.md) |
 
 ## The 30-60-90 plan

@@ -1,6 +1,6 @@
 # A content plan
 
-A set of pages to write, grouped into clusters Google treats as one topic, in the order that pays back first. Each page later gets a [brief](briefs.md). This plan is for pages meant to rank in Google; social posts and a calendar across channels belong to [growth-strategy](../../growth-strategy/SKILL.md). Checked October 2026.
+A set of pages to write, grouped into clusters Google treats as one topic, in the order that pays back first. Each page later gets a [brief](briefs.md). This plan is for pages meant to rank in Google; social posts and a calendar across channels belong to `growth-strategy` (not in this plugin). Checked October 2026.
 
 ## What the evidence changes
 

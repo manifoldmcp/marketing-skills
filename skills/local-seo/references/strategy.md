@@ -10,7 +10,7 @@ The order follows what blocks what. Skip a step only when the baseline shows it 
 2. **Relevance on the profile.** Categories, predefined and custom services, hours (including holidays), attributes, description, photos, and the link to the right page. An afternoon's work that the 2026 survey rates highly.
 3. **The page the profile links to.** One page per service and, for several locations, one per location, with the town in the title and the services, areas, prices and hours in plain text. This feeds the pack, local organic results and AI answers alike ([seo](../../seo/SKILL.md) for the page work).
 4. **Reviews.** A steady ask to every customer and a reply to every review, within Google's policy and the FTC and UK rules ([reviews](reviews.md)).
-5. **Prominence beyond Google.** Yelp and the trade's main directory claimed and consistent; inclusion on the local best-of lists and press the AI engines cite ([AI answers](ai-answers.md), [digital-pr](../../digital-pr/SKILL.md)); local links ([link-building](../../link-building/SKILL.md)).
+5. **Prominence beyond Google.** Yelp and the trade's main directory claimed and consistent; inclusion on the local best-of lists and press the AI engines cite ([AI answers](ai-answers.md), `digital-pr` (not in this plugin)); local links ([link-building](../../link-building/SKILL.md)).
 6. **Spam above the user.** Where a fake or stuffed listing holds the pack, prepare the evidence for the owner to report ([competitors](competitors.md#spam-in-the-pack)).
 
 Choose by the grid's pattern: weak even at the address means steps 1 to 3; strong at the address and fading means steps 4 and 5 (prominence to push the ring out) or a real second location; one rival everywhere means study that rival first.

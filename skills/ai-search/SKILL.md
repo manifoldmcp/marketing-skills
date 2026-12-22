@@ -59,7 +59,7 @@ Open the one the question needs.
 ## Related skills
 
 - Classic Google rankings, content and Search Console: [seo](../seo/SKILL.md). Crawl errors, indexing and migrations: [technical-seo](../technical-seo/SKILL.md).
-- Contacts for cited pages, and links for Google: [link-building](../link-building/SKILL.md). Earned coverage on the publishers engines cite: [digital-pr](../digital-pr/SKILL.md).
-- Reddit threads to take part in: [reddit](../reddit/SKILL.md). The video side: [youtube](../youtube/SKILL.md) and the creators behind cited videos, [creators](../creators/SKILL.md).
-- Who the competitors are and how they position: [competitor-intel](../competitor-intel/SKILL.md). Ads in ChatGPT and Google's AI answers: [paid-ads](../paid-ads/SKILL.md). AI visibility as an awareness measure: [brand-monitoring](../brand-monitoring/SKILL.md).
-- Local picks in AI answers: [local-seo](../local-seo/SKILL.md). Products in ChatGPT and Google's shopping answers, and the feeds behind them: [google-shopping](../google-shopping/SKILL.md). Apps in AI answers: [app-store](../app-store/SKILL.md).
+- Contacts for cited pages, and links for Google: [link-building](../link-building/SKILL.md). Earned coverage on the publishers engines cite: `digital-pr` (not in this plugin).
+- Reddit threads to take part in: `reddit` (not in this plugin). The video side: `youtube` (not in this plugin) and the creators behind cited videos, `creators` (not in this plugin).
+- Who the competitors are and how they position: [competitor-intel](../competitor-intel/SKILL.md). Ads in ChatGPT and Google's AI answers: [paid-ads](../paid-ads/SKILL.md). AI visibility as an awareness measure: `brand-monitoring` (not in this plugin).
+- Local picks in AI answers: [local-seo](../local-seo/SKILL.md). Products in ChatGPT and Google's shopping answers, and the feeds behind them: `google-shopping` (not in this plugin). Apps in AI answers: `app-store` (not in this plugin).

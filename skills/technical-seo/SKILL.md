@@ -58,4 +58,4 @@ Open the one the question needs.
 
 - Keywords, content, rankings, Search Console in general and pages that lost to competitors: [seo](../seo/SKILL.md). AI crawler access, llms.txt and AI Overviews: [ai-search](../ai-search/SKILL.md).
 - Links lost in a drop or a migration, and asking sites to update theirs: [link-building](../link-building/SKILL.md).
-- A technical audit for a prospect or a client report: [agency](../agency/SKILL.md). Where technical work fits in a quarter's growth plan: [growth-strategy](../growth-strategy/SKILL.md).
+- A technical audit for a prospect or a client report: `agency` (not in this plugin). Where technical work fits in a quarter's growth plan: `growth-strategy` (not in this plugin).

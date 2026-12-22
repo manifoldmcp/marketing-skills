@@ -62,22 +62,22 @@ Start with the skill in the middle column; its References table names the job to
 
 | Goal | Start with | Then |
 |---|---|---|
-| Growth with no channel in mind | [growth-strategy](../growth-strategy/SKILL.md) | [market-research](../market-research/SKILL.md), [voice-of-customer](../voice-of-customer/SKILL.md) |
+| Growth with no channel in mind | `growth-strategy` (not in this plugin) | `market-research` (not in this plugin), `voice-of-customer` (not in this plugin) |
 | More traffic from Google | [seo](../seo/SKILL.md), or [technical-seo](../technical-seo/SKILL.md) if traffic fell or pages are not indexed | [link-building](../link-building/SKILL.md), [ai-search](../ai-search/SKILL.md) |
-| Show up in AI answers | [ai-search](../ai-search/SKILL.md) | [seo](../seo/SKILL.md), [digital-pr](../digital-pr/SKILL.md), [reddit](../reddit/SKILL.md) |
-| Links and press | [link-building](../link-building/SKILL.md), [digital-pr](../digital-pr/SKILL.md) | [seo](../seo/SKILL.md), [ai-search](../ai-search/SKILL.md) |
-| Grow on one social platform | The platform's skill: [tiktok](../tiktok/SKILL.md), [instagram](../instagram/SKILL.md), [youtube](../youtube/SKILL.md), [linkedin](../linkedin/SKILL.md), [facebook](../facebook/SKILL.md), [x-twitter](../x-twitter/SKILL.md) | [creators](../creators/SKILL.md), and [growth-strategy](../growth-strategy/SKILL.md) for calendars and repurposing |
-| Show up in communities | [reddit](../reddit/SKILL.md) | [linkedin](../linkedin/SKILL.md), [facebook](../facebook/SKILL.md) for groups |
-| Work with creators | [creators](../creators/SKILL.md) | [tiktok](../tiktok/SKILL.md), [instagram](../instagram/SKILL.md), [youtube](../youtube/SKILL.md), [paid-ads](../paid-ads/SKILL.md) |
-| A local business: Maps, reviews, nearby customers | [local-seo](../local-seo/SKILL.md) | [voice-of-customer](../voice-of-customer/SKILL.md), [facebook](../facebook/SKILL.md) for local groups |
-| Selling products online | [google-shopping](../google-shopping/SKILL.md), or [amazon](../amazon/SKILL.md) for an Amazon seller | [paid-ads](../paid-ads/SKILL.md), [voice-of-customer](../voice-of-customer/SKILL.md) for reviews |
-| An app in the App Store or Google Play | [app-store](../app-store/SKILL.md) | [competitor-intel](../competitor-intel/SKILL.md), [paid-ads](../paid-ads/SKILL.md) |
-| Paid ads | [paid-ads](../paid-ads/SKILL.md) | [competitor-intel](../competitor-intel/SKILL.md), [creators](../creators/SKILL.md) |
-| Leads and outbound | [outbound](../outbound/SKILL.md) | [market-research](../market-research/SKILL.md) for how many fit the ICP, [linkedin](../linkedin/SKILL.md) |
-| Understand customers or a market | [voice-of-customer](../voice-of-customer/SKILL.md), [market-research](../market-research/SKILL.md) | [reddit](../reddit/SKILL.md), [competitor-intel](../competitor-intel/SKILL.md) |
-| Beat competitors | [competitor-intel](../competitor-intel/SKILL.md) | [paid-ads](../paid-ads/SKILL.md), [voice-of-customer](../voice-of-customer/SKILL.md) |
-| Keep watch | [brand-monitoring](../brand-monitoring/SKILL.md) | [seo](../seo/SKILL.md) for rankings and Search Console, [competitor-intel](../competitor-intel/SKILL.md), [ai-search](../ai-search/SKILL.md) for AI answer tracking |
-| Agency work | [agency](../agency/SKILL.md) | The channel skills for the client's goal |
+| Show up in AI answers | [ai-search](../ai-search/SKILL.md) | [seo](../seo/SKILL.md), `digital-pr` (not in this plugin), `reddit` (not in this plugin) |
+| Links and press | [link-building](../link-building/SKILL.md), `digital-pr` (not in this plugin) | [seo](../seo/SKILL.md), [ai-search](../ai-search/SKILL.md) |
+| Grow on one social platform | The platform's skill: `tiktok` (not in this plugin), `instagram` (not in this plugin), `youtube` (not in this plugin), `linkedin` (not in this plugin), `facebook` (not in this plugin), `x-twitter` (not in this plugin) | `creators` (not in this plugin), and `growth-strategy` (not in this plugin) for calendars and repurposing |
+| Show up in communities | `reddit` (not in this plugin) | `linkedin` (not in this plugin), `facebook` (not in this plugin) for groups |
+| Work with creators | `creators` (not in this plugin) | `tiktok` (not in this plugin), `instagram` (not in this plugin), `youtube` (not in this plugin), [paid-ads](../paid-ads/SKILL.md) |
+| A local business: Maps, reviews, nearby customers | [local-seo](../local-seo/SKILL.md) | `voice-of-customer` (not in this plugin), `facebook` (not in this plugin) for local groups |
+| Selling products online | `google-shopping` (not in this plugin), or `amazon` (not in this plugin) for an Amazon seller | [paid-ads](../paid-ads/SKILL.md), `voice-of-customer` (not in this plugin) for reviews |
+| An app in the App Store or Google Play | `app-store` (not in this plugin) | [competitor-intel](../competitor-intel/SKILL.md), [paid-ads](../paid-ads/SKILL.md) |
+| Paid ads | [paid-ads](../paid-ads/SKILL.md) | [competitor-intel](../competitor-intel/SKILL.md), `creators` (not in this plugin) |
+| Leads and outbound | `outbound` (not in this plugin) | `market-research` (not in this plugin) for how many fit the ICP, `linkedin` (not in this plugin) |
+| Understand customers or a market | `voice-of-customer` (not in this plugin), `market-research` (not in this plugin) | `reddit` (not in this plugin), [competitor-intel](../competitor-intel/SKILL.md) |
+| Beat competitors | [competitor-intel](../competitor-intel/SKILL.md) | [paid-ads](../paid-ads/SKILL.md), `voice-of-customer` (not in this plugin) |
+| Keep watch | `brand-monitoring` (not in this plugin) | [seo](../seo/SKILL.md) for rankings and Search Console, [competitor-intel](../competitor-intel/SKILL.md), [ai-search](../ai-search/SKILL.md) for AI answer tracking |
+| Agency work | `agency` (not in this plugin) | The channel skills for the client's goal |
 
 ## Judgment
 
@@ -91,11 +91,11 @@ Start with the skill in the middle column; its References table names the job to
 - Free and cheap first: the context file, Search Console and AI crawler checks cost nothing, and a reading of where the user stands costs less than a plan built on guesses.
 - Two or three skills, not more. A long list is the problem this skill exists to solve.
 - Match the stage: before launch, demand and customer research come before SEO or ads; a site with traffic and Search Console starts from its own data.
-- If the user cannot say what the goal is, recommend [growth-strategy](../growth-strategy/SKILL.md): it compares the channels and picks two or three.
+- If the user cannot say what the goal is, recommend `growth-strategy` (not in this plugin): it compares the channels and picks two or three.
 - If the Manifold connector is missing, write the context without the search data. The skills still give their knowledge without it; say that measuring anything live needs the connector, and how to connect: https://www.manifoldmcp.com/docs/clients.
 
 ## Related skills
 
-- Buyer personas, pain points, objections, switching forces and customer language from evidence rather than memory: [voice-of-customer](../voice-of-customer/SKILL.md). Its results fill sections 3, 4, 7, 8 and 9; keywords and AI prompts worth tracking, dated, fill 14 ([market-research](../market-research/SKILL.md) for demand, [ai-search](../ai-search/SKILL.md) for prompts).
-- Who the real competitors are, and how to position against them: [competitor-intel](../competitor-intel/SKILL.md) fills sections 5 and 13, and [voice-of-customer](../voice-of-customer/SKILL.md) fills 6.
-- A growth plan built on real data across channels: [growth-strategy](../growth-strategy/SKILL.md).
+- Buyer personas, pain points, objections, switching forces and customer language from evidence rather than memory: `voice-of-customer` (not in this plugin). Its results fill sections 3, 4, 7, 8 and 9; keywords and AI prompts worth tracking, dated, fill 14 (`market-research` (not in this plugin) for demand, [ai-search](../ai-search/SKILL.md) for prompts).
+- Who the real competitors are, and how to position against them: [competitor-intel](../competitor-intel/SKILL.md) fills sections 5 and 13, and `voice-of-customer` (not in this plugin) fills 6.
+- A growth plan built on real data across channels: `growth-strategy` (not in this plugin).

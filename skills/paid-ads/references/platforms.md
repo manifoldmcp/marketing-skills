@@ -29,7 +29,7 @@ What changed on Meta, Google, LinkedIn and TikTok in 2025 and 2026, and what it 
 ## TikTok: cheap reach, weaker conversion
 
 - Impressions are the cheapest of the four (median CPM about $4 against about $15 on Meta, Triple Whale, 2025 to 2026), but conversion rate and CTR fell over the year while CPM fell faster. TikTok buys attention cheaply; it converts less of it.
-- Creative that looks like a native post (a person talking to camera, captions, the product or problem in the first seconds) is the format the platform rewards. Spark Ads promote an existing organic or creator post, which carries its comments and social proof; the creator side belongs to [creators](../../creators/SKILL.md).
+- Creative that looks like a native post (a person talking to camera, captions, the product or problem in the first seconds) is the format the platform rewards. Spark Ads promote an existing organic or creator post, which carries its comments and social proof; the creator side belongs to `creators` (not in this plugin).
 - The TikTok ad library covers Europe only (see [ad libraries](ad-libraries.md#tiktok)), so a US competitor's TikTok ads are invisible to the tools.
 
 ## Choosing between them

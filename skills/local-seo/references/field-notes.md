@@ -96,4 +96,4 @@ Eight different practices filled the nine ZIP slots; only one appeared in two ZI
 - ChatGPT's retrieved pages for "dentist near me" were directories (Zocdoc, Healthgrades, Opencare, WebMD, Vitals, Yellow Pages, Birdeye). Neither yelp.com nor facebook.com was cited or named in any answer.
 - AI Overview returned no answer on all three of its cells.
 
-Earlier local runs on Facebook, Yelp and Reddit in Google and AI answers are in the [facebook](../../facebook/SKILL.md) skill.
+Earlier local runs on Facebook, Yelp and Reddit in Google and AI answers are in the `facebook` (not in this plugin) skill.

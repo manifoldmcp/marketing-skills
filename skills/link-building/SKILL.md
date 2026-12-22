@@ -60,6 +60,6 @@ Open the one the question needs.
 ## Related skills
 
 - Rankings, content, keywords and Search Console: [seo](../seo/SKILL.md). Redirect maps, migrations and crawl errors: [technical-seo](../technical-seo/SKILL.md).
-- Press campaigns, journalists and podcasts that earn links: [digital-pr](../digital-pr/SKILL.md). Sources AI answers cite, and lists engines quote: [ai-search](../ai-search/SKILL.md).
-- Who the competitors are: [competitor-intel](../competitor-intel/SKILL.md). Affiliates and sponsored creators: [creators](../creators/SKILL.md). New brand mentions over time: [brand-monitoring](../brand-monitoring/SKILL.md).
-- People at companies for sales, personal data and verification rules: [outbound](../outbound/SKILL.md).
+- Press campaigns, journalists and podcasts that earn links: `digital-pr` (not in this plugin). Sources AI answers cite, and lists engines quote: [ai-search](../ai-search/SKILL.md).
+- Who the competitors are: [competitor-intel](../competitor-intel/SKILL.md). Affiliates and sponsored creators: `creators` (not in this plugin). New brand mentions over time: `brand-monitoring` (not in this plugin).
+- People at companies for sales, personal data and verification rules: `outbound` (not in this plugin).

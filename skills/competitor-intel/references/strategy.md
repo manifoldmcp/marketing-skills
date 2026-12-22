@@ -27,7 +27,7 @@ The goal (win deals against a named rival, take search or AI share, defend again
 
 - **One main competitor per plan.** A plan against five rivals is a plan against none.
 - **Attack where it is weak and the user's buyers are**, never where it is strongest. A small team should not fight a paid war with a larger rival; headcount and active ads show what it can outspend, and funding the tools cannot see, so ask.
-- **For an early company, positioning is usually the core:** a segment or a claim no rival owns ([voice-of-customer](../../voice-of-customer/SKILL.md)).
+- **For an early company, positioning is usually the core:** a segment or a claim no rival owns (`voice-of-customer` (not in this plugin)).
 - **The AI shortlist is now part of the battlefield.** The vendor ranked first before contact wins most deals (6sense, July 2026), and engines build their lists from list pages, including rivals' own "alternatives" pages. Where rivals own the answers, the work is in [ai-search](../../ai-search/SKILL.md).
 - **Comparison and alternatives keywords** with volume and weak pages go to [seo](../../seo/SKILL.md); a paid push gets its creative research from [paid-ads](../../paid-ads/SKILL.md).
 

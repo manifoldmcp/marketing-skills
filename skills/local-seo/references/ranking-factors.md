@@ -42,7 +42,7 @@ Moves since the 2023 edition that change advice: predefined services on the prof
 ## Prominence: reviews, links, mentions
 
 - Google names review count and score. Practitioner studies (correlational, mostly vendor) find count and recency associate with pack position more than average rating; the rating mostly decides whether the searcher clicks ([reviews](reviews.md)).
-- Links and local press feed both prominence and the organic results; [link-building](../../link-building/SKILL.md) and [digital-pr](../../digital-pr/SKILL.md) own that work.
+- Links and local press feed both prominence and the organic results; [link-building](../../link-building/SKILL.md) and `digital-pr` (not in this plugin) own that work.
 - Being named on local best-of lists is the survey's top factor for AI answers, and AI engines cite such lists for "best X in town" prompts ([AI answers](ai-answers.md)).
 
 ## Folklore to drop
