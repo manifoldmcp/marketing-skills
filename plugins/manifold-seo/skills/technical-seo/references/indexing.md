@@ -34,7 +34,7 @@ Google says plainly not to expect every URL to be indexed. The question is wheth
 - **Canonicals before and after rendering.** Google reads the canonical in both. Put it in the raw HTML; if JavaScript sets it, set the same URL. In the HTTP Archive's 2025 crawl, about 3% of pages changed their canonical during rendering and 0.7% had conflicting canonicals.
 - **Links need `<a href>`.** Googlebot does not click and does not follow fragment routes (`#/page`). Each view needs its own URL through the History API.
 - **Soft 404 in single-page apps:** redirect missing routes to a URL that returns 404, or add `noindex` to the error view.
-- **Other engines mostly do not render.** AI answer crawlers read the raw HTML; a client-rendered site is empty to them. That check lives in [ai-search](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/ai-search/SKILL.md).
+- **Other engines mostly do not render.** AI answer crawlers read the raw HTML; a client-rendered site is empty to them. That check lives in `ai-search` (not in this plugin).
 
 ## Canonicals
 

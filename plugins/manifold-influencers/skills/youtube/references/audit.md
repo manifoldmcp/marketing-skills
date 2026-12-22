@@ -4,7 +4,7 @@ Two jobs on public numbers: what a channel publishes and what works for it (the 
 
 ## A channel audit
 
-**Inputs.** Two or three competitor channels by handle, and the user's own to compare. Given only company names, search YouTube for the brand and take the channel whose `author_name` matches; a channel that only reviews the brand is not theirs. If the user does not know the competitors, [competitor-intel](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/competitor-intel/SKILL.md) finds them first.
+**Inputs.** Two or three competitor channels by handle, and the user's own to compare. Given only company names, search YouTube for the brand and take the channel whose `author_name` matches; a channel that only reviews the brand is not theirs. If the user does not know the competitors, `competitor-intel` (not in this plugin) finds them first.
 
 **What to read, per channel** (about 15 credits a channel, 60 for the user and three rivals):
 
@@ -23,7 +23,7 @@ Two jobs on public numbers: what a channel publishes and what works for it (the 
 - Paid and recorded videos stay out of the medians ([channel data](channel-data.md#channel-health)). A product demo with a million views and a handful of comments was probably run as an ad: it shows ad spend, not demand.
 - Since 24 August 2026 views count from the first frame ([platform](platform.md#what-a-view-is-now)); compare the competitor's recent videos with the user's recent videos, not with their 2025 ones.
 - What a channel's Studio would show (CTR, retention, traffic sources) is invisible for competitors. Do not guess it.
-- A weekly watch on a rival's uploads is a monitoring job: [competitor-intel](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/competitor-intel/SKILL.md). The rest of a rival's marketing is there too.
+- A weekly watch on a rival's uploads is a monitoring job: `competitor-intel` (not in this plugin). The rest of a rival's marketing is there too.
 
 ## One video that took off
 

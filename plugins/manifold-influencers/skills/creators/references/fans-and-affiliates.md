@@ -1,6 +1,6 @@
 # Fans and affiliates
 
-Two lists of people who already move buyers: creators posting about the brand without being paid, and publishers and creators earning from competitors. Both are cheaper and more believable than a cold creator. New brand mentions every week belong to [brand-monitoring](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/brand-monitoring/SKILL.md); this is the one-off list to work with.
+Two lists of people who already move buyers: creators posting about the brand without being paid, and publishers and creators earning from competitors. Both are cheaper and more believable than a cold creator. New brand mentions every week belong to `brand-monitoring` (not in this plugin); this is the one-off list to work with.
 
 ## Brand fans
 
@@ -27,5 +27,5 @@ The best affiliate recruits already earn from a competitor: they have the audien
 - **Likely from rankings.** `seo_search_keywords` with `seed: "<competitor> review"` for which review searches have volume, then `seo_get_serp` for "<competitor> review", "<competitor> alternatives" and "best <category>". A publisher ranking for a competitor's review usually earns from it. Say which rows are proven (a parameter) and which likely (a ranking).
 - **Video reviewers.** `youtube_search_videos` with "<competitor> review", `since: "year"`, then `youtube_get_video` on the strongest: the description's `links` show the creator's affiliate links (amzn.to, geni.us, tidd.ly, a brand's referral URL; all four reviews in our run had them). A creator already using affiliate links will compare the user's terms with what they earn now.
 - **Size by reach.** `seo_get_traffic_estimates` (50 credits plus 50 per 100 domains) and `seo_get_domain_ratings`; rank by `organic_traffic`, and drop sites under about 1,000 visits a month unless they cover the niche exactly.
-- **Contact** the partnerships person (marketing, the owner or business development) through the contact steps in [link-building](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/link-building/SKILL.md) with `department: ["marketing", "executive", "sales"]`.
+- **Contact** the partnerships person (marketing, the owner or business development) through the contact steps in `link-building` (not in this plugin) with `department: ["marketing", "executive", "sales"]`.
 - **Before outreach,** the user must have commission terms; never promise terms they have not set. A publisher promoting three competitors will compare. Skip coupon and cashback sites unless the user wants them. One row per publisher with its strongest evidence page. About 780 credits for 20 partners.

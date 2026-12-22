@@ -29,9 +29,9 @@ About 40 credits. Per platform, note how many distinct creators post and their m
 |---|---|---|
 | Days 1 to 30 | Shortlist of 30 ([finding](finding.md)), top 10 vetted ([vetting](vetting.md)), product to 15 to 20 nano and micro creators, the brief written ([brief](brief.md)) | Gifted creators who posted; their posts' views against their own median |
 | Days 31 to 60 | Three to five paid posts from vetted micro and mid creators, each with its own code | Each post's views against the creator's median; buying questions in its comments; code redemptions from the user's store |
-| Days 61 to 90 | Re-hire the two whose posts beat their median; run the best posts as ads ([paid-ads](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/paid-ads/SKILL.md)); drop the rest | Cost per redemption per creator; count of posts naming the brand in the baseline searches |
+| Days 61 to 90 | Re-hire the two whose posts beat their median; run the best posts as ads (`paid-ads` (not in this plugin)); drop the rest | Cost per redemption per creator; count of posts naming the brand in the baseline searches |
 
-Give each period an owner and three first actions for this week. Codes and sales live in the user's store: ask for them at each checkpoint. The host keeps the baseline; weekly brand mentions are a `mentions` monitor in [brand-monitoring](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/brand-monitoring/SKILL.md).
+Give each period an owner and three first actions for this week. Codes and sales live in the user's store: ask for them at each checkpoint. The host keeps the baseline; weekly brand mentions are a `mentions` monitor in `brand-monitoring` (not in this plugin).
 
 ## Setting targets honestly
 
@@ -44,4 +44,4 @@ Give each period an owner and three first actions for this week. Codes and sales
 - **Count:** about 15 small creators (10K to 100K followers) rather than one large one, unless the date needs a guaranteed audience.
 - **Launch fit:** one page of recent posts per creator. Do they cover new products ("I tried", unboxings), take paid posts, and post often enough to hit a date? A creator who has never shown a product will not start with the user's.
 - **Dates:** product in hand by T-21 (T-30 for YouTube, where a review takes longer), brief by T-10 with the embargo, live between launch day and T+3, a code per creator. Vet paid creators the launch leans on; skip vetting for gifted posts to small creators.
-- The rest of the launch (channels, timing, the day itself) belongs to [growth-strategy](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/growth-strategy/SKILL.md).
+- The rest of the launch (channels, timing, the day itself) belongs to `growth-strategy` (not in this plugin).

@@ -32,4 +32,4 @@ About 65 credits for ten queries.
 - A topic that only works as a templated series at volume is the content YouTube's inauthentic-content rules target ([platform](platform.md#mass-produced-content)). An idea needs a point of view the channel can bring.
 - The tools see what people search and watch, not what converts. When the user asks which video will bring customers, say their own analytics answer that.
 - Never invent a number the evidence does not hold. Every row names its query and volume, or its video URL and views.
-- Ideas across every channel, not only YouTube, belong in [growth-strategy](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/growth-strategy/SKILL.md).
+- Ideas across every channel, not only YouTube, belong in `growth-strategy` (not in this plugin).

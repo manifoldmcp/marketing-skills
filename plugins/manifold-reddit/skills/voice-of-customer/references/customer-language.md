@@ -25,6 +25,6 @@ The exact words buyers use for the problem, the outcome and the alternatives, co
 
 ## Consent and the law
 
-The FTC's rule on fake reviews and testimonials (announced 14 August 2024, in force 21 October 2024, 16 CFR Part 465) bans reviews and testimonials that misrepresent who wrote them, including AI-generated ones and ones from people who do not exist, and lets the FTC seek civil penalties. So in US marketing: no composite "customer" quotes, no synthetic personas quoted as customers, no buying reviews conditioned on sentiment, no undisclosed insider reviews. Elsewhere, consumer-protection law (the UK's DMCC Act 2024 among others) bans fake reviews too. Personal-data rules for people found online live in [outbound](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/outbound/SKILL.md).
+The FTC's rule on fake reviews and testimonials (announced 14 August 2024, in force 21 October 2024, 16 CFR Part 465) bans reviews and testimonials that misrepresent who wrote them, including AI-generated ones and ones from people who do not exist, and lets the FTC seek civil penalties. So in US marketing: no composite "customer" quotes, no synthetic personas quoted as customers, no buying reviews conditioned on sentiment, no undisclosed insider reviews. Elsewhere, consumer-protection law (the UK's DMCC Act 2024 among others) bans fake reviews too. Personal-data rules for people found online live in `outbound` (not in this plugin).
 
 Offer to write the phrases, with their sources, into section 9 of `.agents/product-marketing.md`.

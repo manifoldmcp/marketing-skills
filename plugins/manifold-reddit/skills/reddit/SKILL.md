@@ -60,8 +60,8 @@ Open the one the question needs.
 
 ## Related skills
 
-- Pain points, objections and personas across Reddit, reviews and social comments: [voice-of-customer](../voice-of-customer/SKILL.md). Complaints about named competitors and "alternative to X" threads: [competitor-intel](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/competitor-intel/SKILL.md).
-- AI answers on every engine, of which Reddit is one source: [ai-search](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/ai-search/SKILL.md). Google rankings: [seo](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/seo/SKILL.md).
-- Reddit ads and other paid campaigns: [paid-ads](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/paid-ads/SKILL.md). Watching the brand's mentions on Reddit and elsewhere on a schedule: [brand-monitoring](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/brand-monitoring/SKILL.md).
-- A launch across Reddit and other communities, and which channels to use at all: [growth-strategy](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/growth-strategy/SKILL.md). Whether the demand exists: [market-research](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/market-research/SKILL.md).
-- The same daily engagement on other networks: [linkedin](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/linkedin/SKILL.md), and Facebook groups: [facebook](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/facebook/SKILL.md).
+- Pain points, objections and personas across Reddit, reviews and social comments: [voice-of-customer](../voice-of-customer/SKILL.md). Complaints about named competitors and "alternative to X" threads: `competitor-intel` (not in this plugin).
+- AI answers on every engine, of which Reddit is one source: `ai-search` (not in this plugin). Google rankings: `seo` (not in this plugin).
+- Reddit ads and other paid campaigns: `paid-ads` (not in this plugin). Watching the brand's mentions on Reddit and elsewhere on a schedule: `brand-monitoring` (not in this plugin).
+- A launch across Reddit and other communities, and which channels to use at all: `growth-strategy` (not in this plugin). Whether the demand exists: `market-research` (not in this plugin).
+- The same daily engagement on other networks: `linkedin` (not in this plugin), and Facebook groups: `facebook` (not in this plugin).

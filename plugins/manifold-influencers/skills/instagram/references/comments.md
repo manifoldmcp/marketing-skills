@@ -1,6 +1,6 @@
 # Mining Instagram comments
 
-The questions, objections, desires and words people use under the posts and reels that matter, coded into themes with counts and verbatim quotes. Comments are where buyers say what they doubt and want in their own language. Cross-platform pain and objection research, with Reddit and reviews, belongs to [voice-of-customer](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/voice-of-customer/SKILL.md); this is the Instagram slice.
+The questions, objections, desires and words people use under the posts and reels that matter, coded into themes with counts and verbatim quotes. Comments are where buyers say what they doubt and want in their own language. Cross-platform pain and objection research, with Reddit and reviews, belongs to `voice-of-customer` (not in this plugin); this is the Instagram slice.
 
 ## Method
 

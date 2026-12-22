@@ -43,6 +43,6 @@ One table: rank, pain (buyer words), the job behind it, what people do about it 
 
 ## Honesty
 
-- Write "in 15 threads read", never "most people on Reddit". Counts rank pains against each other; for how many people have the problem, use [market-research](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/market-research/SKILL.md).
+- Write "in 15 threads read", never "most people on Reddit". Counts rank pains against each other; for how many people have the problem, use `market-research` (not in this plugin).
 - Quote verbatim with the link; never paraphrase inside quote marks, and check every quote against its row before delivering. Leave usernames out.
-- Never post, reply or contact anyone; listening on a schedule belongs to [brand-monitoring](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/brand-monitoring/SKILL.md).
+- Never post, reply or contact anyone; listening on a schedule belongs to `brand-monitoring` (not in this plugin).

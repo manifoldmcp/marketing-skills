@@ -31,4 +31,8 @@ Then sign in to Manifold: on the plugin's Connectors tab in Claude, or with `/mc
 
 The plugin connects the Manifold MCP server at `https://mcp.manifoldmcp.com/mcp`. If you also have the main `manifold` plugin, Claude uses one connection for both. Manifold looks things up; it never changes your site.
 
+## Where the answers come from
+
+The answers come from [DataForSEO](https://dataforseo.com), a search and AI data company that Manifold buys them from. DataForSEO runs each prompt on its own systems and returns the answer and its sources. Manifold does not ask you for a ChatGPT, Claude, Gemini or Perplexity account, and is not affiliated with those companies.
+
 More marketing skills are in the main [Manifold plugin](https://github.com/manifoldmcp/marketing-skills). Questions and bugs go to [issues](https://github.com/manifoldmcp/marketing-skills/issues).

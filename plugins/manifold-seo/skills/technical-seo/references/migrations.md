@@ -51,7 +51,7 @@ Deliver: old URL, clicks or estimated traffic (say which), linking domains, top 
 - `seo_get_page` shows where a redirect ends, not whether it was a 301 or a 302 or how many hops it took. A host with a shell can read each hop with `curl -sIL`; otherwise the user runs a redirect checker. The crawl's `status_codes` counts 301 against 302 only for old URLs still linked inside the site.
 - In the first weeks trust live positions and Search Console: `seo_get_ranked_keywords` is cached seven days and the provider's index refreshes on its own schedule, so it lags.
 - The user, not a tool, runs Change of Address and submits the new sitemap.
-- Links to old URLs pass through redirects, but a direct link does not depend on one being kept. After a domain change, ask the sites behind the strongest links (by `dr_from`) to update them: finding their contacts is in [link-building](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/link-building/SKILL.md).
+- Links to old URLs pass through redirects, but a direct link does not depend on one being kept. After a domain change, ask the sites behind the strongest links (by `dr_from`) to update them: finding their contacts is in `link-building` (not in this plugin).
 
 Budget after launch about 165 credits.
 

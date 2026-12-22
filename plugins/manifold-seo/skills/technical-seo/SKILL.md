@@ -56,6 +56,6 @@ Open the one the question needs.
 
 ## Related skills
 
-- Keywords, content, rankings, Search Console in general and pages that lost to competitors: [seo](../seo/SKILL.md). AI crawler access, llms.txt and AI Overviews: [ai-search](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/ai-search/SKILL.md).
-- Links lost in a drop or a migration, and asking sites to update theirs: [link-building](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/link-building/SKILL.md).
-- A technical audit for a prospect or a client report: [agency](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/agency/SKILL.md). Where technical work fits in a quarter's growth plan: [growth-strategy](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/growth-strategy/SKILL.md).
+- Keywords, content, rankings, Search Console in general and pages that lost to competitors: [seo](../seo/SKILL.md). AI crawler access, llms.txt and AI Overviews: `ai-search` (not in this plugin).
+- Links lost in a drop or a migration, and asking sites to update theirs: `link-building` (not in this plugin).
+- A technical audit for a prospect or a client report: `agency` (not in this plugin). Where technical work fits in a quarter's growth plan: `growth-strategy` (not in this plugin).

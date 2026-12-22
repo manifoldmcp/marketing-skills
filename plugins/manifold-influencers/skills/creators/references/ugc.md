@@ -35,4 +35,4 @@ Keep authors with two or more product-style videos, or one strong one (a clear d
 
 ## Cost and delivery
 
-About 78 credits for 20 makers: five TikTok queries and three Instagram hashtags at two pages, two ad-library searches, 30 profiles, 20 listings, 10 transcripts. Deliver: creator, platform and link, followers, styles, best example (URL, views), its hook from the transcript, on camera (face, voice-over, hands), brand-work signs, portfolio or contact, and a line on fit. Sort by craft. The ad angles the maker works from belong to [paid-ads](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/paid-ads/SKILL.md).
+About 78 credits for 20 makers: five TikTok queries and three Instagram hashtags at two pages, two ad-library searches, 30 profiles, 20 listings, 10 transcripts. Deliver: creator, platform and link, followers, styles, best example (URL, views), its hook from the transcript, on camera (face, voice-over, hands), brand-work signs, portfolio or contact, and a line on fit. Sort by craft. The ad angles the maker works from belong to `paid-ads` (not in this plugin).

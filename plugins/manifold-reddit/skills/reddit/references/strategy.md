@@ -36,7 +36,7 @@ About 10 credits more, or about 91 with the AI check.
 - Weekly threads to answer, when the check-in shows 5 or more relevant posts a week across the chosen communities ([threads and replies](threads.md)).
 - Pain-point mining, when the user is pre-launch or needs messaging ([pain points](pain-points.md)).
 - Threads Google and AI engines show, when the category's SERPs or Perplexity and AI Mode answers carry Reddit ([Google and AI answers](search-and-ai.md)).
-- Complaints about competitors and "alternative to X" threads: [competitor-intel](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/competitor-intel/SKILL.md). A scheduled watch of the communities and the brand: [brand-monitoring](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/brand-monitoring/SKILL.md).
+- Complaints about competitors and "alternative to X" threads: `competitor-intel` (not in this plugin). A scheduled watch of the communities and the brand: `brand-monitoring` (not in this plugin).
 
 ## The 30-60-90 days
 
@@ -50,7 +50,7 @@ Give each period an owner and three first actions for this week. The 30-day KPI 
 
 ## Reddit ads
 
-For an organic marketer, what matters about the paid side (campaign planning and creative go to [paid-ads](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/paid-ads/SKILL.md)):
+For an organic marketer, what matters about the paid side (campaign planning and creative go to `paid-ads` (not in this plugin)):
 
 - **Ads are the route many communities point to.** 4 of the 20 communities we read tell companies to buy ads rather than post. Paying is how to reach a community that bans the product mention.
 - **Ads are posts.** They take comments by default, in public, and Reddit users comment bluntly. Leave comments on only if someone will answer them honestly within the day; an ignored thread of complaints under an ad is worse than none.

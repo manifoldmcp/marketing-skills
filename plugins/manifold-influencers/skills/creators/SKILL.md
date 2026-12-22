@@ -61,7 +61,7 @@ Open the one the question needs.
 ## Related skills
 
 - The user's own channels and how each platform's feed works: [tiktok](../tiktok/SKILL.md), [instagram](../instagram/SKILL.md), [youtube](../youtube/SKILL.md).
-- Running creator posts as ads, and reading competitors' ad libraries in depth: [paid-ads](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/paid-ads/SKILL.md).
-- Contacts at a creator's or publisher's own site, and affiliate sites as link sources: [link-building](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/link-building/SKILL.md). Email verification and personal data rules: [outbound](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/outbound/SKILL.md).
-- Mentions of the brand every week: [brand-monitoring](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/brand-monitoring/SKILL.md). Who the competitors are: [competitor-intel](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/competitor-intel/SKILL.md).
-- Whether creators are the right channel at all, and launch plans: [growth-strategy](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/growth-strategy/SKILL.md). Creators behind videos AI answers cite: [ai-search](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/ai-search/SKILL.md).
+- Running creator posts as ads, and reading competitors' ad libraries in depth: `paid-ads` (not in this plugin).
+- Contacts at a creator's or publisher's own site, and affiliate sites as link sources: `link-building` (not in this plugin). Email verification and personal data rules: `outbound` (not in this plugin).
+- Mentions of the brand every week: `brand-monitoring` (not in this plugin). Who the competitors are: `competitor-intel` (not in this plugin).
+- Whether creators are the right channel at all, and launch plans: `growth-strategy` (not in this plugin). Creators behind videos AI answers cite: `ai-search` (not in this plugin).

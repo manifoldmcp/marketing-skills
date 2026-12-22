@@ -1,6 +1,6 @@
 # A content plan
 
-A set of pages to write, grouped into clusters Google treats as one topic, in the order that pays back first. Each page later gets a [brief](briefs.md). This plan is for pages meant to rank in Google; social posts and a calendar across channels belong to [growth-strategy](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/growth-strategy/SKILL.md). Checked October 2026.
+A set of pages to write, grouped into clusters Google treats as one topic, in the order that pays back first. Each page later gets a [brief](briefs.md). This plan is for pages meant to rank in Google; social posts and a calendar across channels belong to `growth-strategy` (not in this plugin). Checked October 2026.
 
 ## What the evidence changes
 
@@ -23,7 +23,7 @@ A set of pages to write, grouped into clusters Google treats as one topic, in th
 
 ## Priority
 
-Score each cluster by volume (as buckets, not sums), `kd` against the site's reach, intent close to the product, whether an asset the site owns can anchor it, and whether a competitor ranks with a page the team can beat. Where `ai_overview` shows on most of its SERPs, `seo_get_keyword_metrics` with `ai_volume: true` on the head terms (about 11 credits for 20) shows how often AI engines get the same question; a high value makes the cluster an [ai-search](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/ai-search/SKILL.md) job as well, since the clicks go to whoever the answer cites. Clusters that feed a comparison, a use case or a template leading to the product go first.
+Score each cluster by volume (as buckets, not sums), `kd` against the site's reach, intent close to the product, whether an asset the site owns can anchor it, and whether a competitor ranks with a page the team can beat. Where `ai_overview` shows on most of its SERPs, `seo_get_keyword_metrics` with `ai_volume: true` on the head terms (about 11 credits for 20) shows how often AI engines get the same question; a high value makes the cluster an `ai-search` (not in this plugin) job as well, since the clicks go to whoever the answer cites. Clusters that feed a comparison, a use case or a template leading to the product go first.
 
 Size the months to the team: one good page a week beats five thin ones. A new site starts with low-KD questions, which build the reach for the head term later.
 

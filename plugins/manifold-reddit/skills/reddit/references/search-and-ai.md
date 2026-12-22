@@ -19,7 +19,7 @@ Which engines still read and show Reddit, which threads they show for the user's
 - **Every tracker here is a vendor** with an undisclosed or partial sample, and the numbers disagree. Trust the direction and the dates, not the decimals.
 - **What Reddit says:** the ChatGPT change has "no meaningful impact" on its business, and in June 2026 that there is no guarantee Reddit content makes its way into LLMs. Reddit licenses its data to Google (since February 2024, Google's announcement of 22 February) and OpenAI (since May 2024, announced 16 May), and sues scrapers that take it without a licence.
 
-So for AI visibility, Reddit is a Perplexity and Google lever in late 2026, not a ChatGPT one. For the engines as a whole, see [ai-search](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/ai-search/SKILL.md).
+So for AI visibility, Reddit is a Perplexity and Google lever in late 2026, not a ChatGPT one. For the engines as a whole, see `ai-search` (not in this plugin).
 
 ## What kind of thread gets shown
 

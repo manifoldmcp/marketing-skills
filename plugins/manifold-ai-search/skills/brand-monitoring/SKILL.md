@@ -55,7 +55,7 @@ Open the one the question needs.
 
 ## Related skills
 
-- Mentions and citations in AI answers: [ai-search](../ai-search/SKILL.md). What rivals launch, charge and say: [competitor-intel](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/competitor-intel/SKILL.md).
-- Turning mentions into client reports: [agency](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/agency/SKILL.md). Complaints as research rather than alerts: [voice-of-customer](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/voice-of-customer/SKILL.md).
-- Answering a Reddit thread a run found, and choosing communities: [reddit](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/reddit/SKILL.md). Mentions without a link: [link-building](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/link-building/SKILL.md). Press coverage: [digital-pr](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/digital-pr/SKILL.md).
-- Search Console and keyword data in depth: [seo](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/seo/SKILL.md). Launch-day reaction: [growth-strategy](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/growth-strategy/SKILL.md).
+- Mentions and citations in AI answers: [ai-search](../ai-search/SKILL.md). What rivals launch, charge and say: `competitor-intel` (not in this plugin).
+- Turning mentions into client reports: `agency` (not in this plugin). Complaints as research rather than alerts: `voice-of-customer` (not in this plugin).
+- Answering a Reddit thread a run found, and choosing communities: `reddit` (not in this plugin). Mentions without a link: `link-building` (not in this plugin). Press coverage: `digital-pr` (not in this plugin).
+- Search Console and keyword data in depth: `seo` (not in this plugin). Launch-day reaction: `growth-strategy` (not in this plugin).

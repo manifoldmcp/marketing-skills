@@ -251,8 +251,17 @@ The plugin is Markdown skills, two manifests and one connector entry. It runs no
 - **Where calls go.** The skills tell your agent which tools to call on the Manifold MCP server at `https://mcp.manifoldmcp.com/mcp`, the only server the plugin adds. You sign in to it with your Manifold account; the plugin holds no credentials.
 - **What a call sends.** Only the parameters the call needs: domains, URLs, keywords, prompts to ask AI engines, social handles and post URLs, subreddit names, company and person filters, the names and domains used to look up a work email, and email addresses to verify.
 - **Where the server gets its data.** DataForSEO for search, keyword, backlink, site audit and AI answer data; a social data provider for public Reddit, social platform and ad library data; verified work email lookup providers for company data, professional contacts and email verification. Two tools fetch the site you name directly. These providers receive the parameters of a call, never your name, email address or account.
-- **What the server keeps.** Your credit balance, the charge for each call, task results for 30 days and cached results. The full policy is at https://www.manifoldmcp.com/privacy.
+- **What the server keeps.** Your credit balance, the charge for each call, task results for 30 days, cached results, and copies of the data providers' responses. The full policy is at https://www.manifoldmcp.com/privacy.
 - **What it never does.** Send email, post, comment, message, buy, or change anything on another service. The skills hand you the results to act on.
+
+## Contact data: sources, legal basis and opt-out
+
+The `leads_*` tools return business contact details for named people: name, job title, employer and work email.
+
+- **Sources.** Third-party B2B contact data providers, which collect from public professional sources such as company websites and professional profiles, and verify addresses against mail servers. We name the provider for any record on request.
+- **Legal basis.** Legitimate interests (UK GDPR Article 6(1)(f)) for business-to-business contact. You need your own lawful basis to use them.
+- **Storage.** Cached results last up to 90 days. We also keep copies of the providers' responses for analysis, with no fixed period yet.
+- **Opt-out.** If you are listed, email support@manifoldmcp.com. We remove your data from everything we hold within 30 days and tell you which provider it came from, so you can ask them to remove it too.
 
 ## Contributing
 

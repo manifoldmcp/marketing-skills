@@ -1,6 +1,6 @@
 # A YouTube plan
 
-When the user wants a plan, not a check: which topics already pull views in the category, who owns them and how, and whether to build a channel, borrow other people's audiences, or both, over 90 days. Whether to be on YouTube at all is a channel choice for [growth-strategy](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/growth-strategy/SKILL.md).
+When the user wants a plan, not a check: which topics already pull views in the category, who owns them and how, and whether to build a channel, borrow other people's audiences, or both, over 90 days. Whether to be on YouTube at all is a channel choice for `growth-strategy` (not in this plugin).
 
 ## Inputs
 
@@ -24,7 +24,7 @@ Ask in one message; use the default and say so for anything unanswered.
 ## Build, borrow, or both
 
 - **Build a channel** when someone can publish at least two videos a month for a year and the buyer questions have search demand or AI citations. A new channel is found through search, suggested videos and AI answers long before the home feed; "how to", comparison and review videos keep being found for years, while trend topics favour channels that already have an audience.
-- **Borrow audiences** when nobody can publish steadily: sponsor channels whose recent median fits ([creators](../../creators/SKILL.md)), or send the founder onto podcasts that publish on YouTube ([digital-pr](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/digital-pr/SKILL.md)). Get-featured asks on videos AI answers already cite are borrowing too.
+- **Borrow audiences** when nobody can publish steadily: sponsor channels whose recent median fits ([creators](../../creators/SKILL.md)), or send the founder onto podcasts that publish on YouTube (`digital-pr` (not in this plugin)). Get-featured asks on videos AI answers already cite are borrowing too.
 - **No one on camera:** screen-recorded tutorials and comparisons still work, and none of the AI-cited videos in our runs needed a large audience. A faceless channel of templated videos at volume is what YouTube's rules now target ([platform](platform.md#mass-produced-content)).
 - **Shorts:** plan them for reach and for search, not revenue: from February 2027 Shorts revenue needs 10 million views in 90 days ([platform](platform.md#partner-program-thresholds)), and the tools cannot measure a Shorts strategy.
 

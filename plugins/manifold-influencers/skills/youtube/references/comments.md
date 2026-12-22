@@ -32,4 +32,4 @@ A table: theme, code, comments, total likes, videos it appears on, two or three 
 - A theme on one video belongs to that video. One that recurs across several channels' videos is stronger than one busy thread; report those first.
 - A question asking for a recommendation is the strongest buying intent a comment carries. Views and likes on the video measure attention, not intent.
 - Commenters are private people. Quote them as evidence for the user; in public copy, paraphrase and never name them. Never turn commenters into a lead list, and never reply or contact anyone.
-- Pains ranked across Reddit, reviews and every platform, and personas built from them, belong to [voice-of-customer](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/voice-of-customer/SKILL.md).
+- Pains ranked across Reddit, reviews and every platform, and personas built from them, belong to `voice-of-customer` (not in this plugin).

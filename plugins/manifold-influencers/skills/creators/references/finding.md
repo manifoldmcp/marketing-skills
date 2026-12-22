@@ -33,7 +33,7 @@ All searches are ranked samples, never complete, and cached 6 hours (repeats are
 ## Contacts
 
 - **The bio first.** Creators who take deals print a business email or a manager there. The profile `email` field is often null even when the bio shows an address (TikTok and Instagram in our run); YouTube's `email` is filled when the channel's bio gives one.
-- **Then the `website`.** It is usually a link-in-bio page (Linktree, Beacons) that the host can open; when it is the creator's own domain, run the contact steps in [link-building](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/link-building/SKILL.md) with `department: ["executive", "marketing"]`, since the creator owns the site, and verify the one address the user will write to.
+- **Then the `website`.** It is usually a link-in-bio page (Linktree, Beacons) that the host can open; when it is the creator's own domain, run the contact steps in `link-building` (not in this plugin) with `department: ["executive", "marketing"]`, since the creator owns the site, and verify the one address the user will write to.
 - Otherwise the contact is a platform DM, which the user sends. Never guess an address.
 
 ## Cost and delivery

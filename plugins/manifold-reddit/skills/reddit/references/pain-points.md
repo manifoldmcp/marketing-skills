@@ -16,7 +16,7 @@ Posting "what are your biggest pain points with X?" is forbidden outright in 5 o
 
 ## Reading it honestly
 
-- **Counts come from ranked samples.** Write "in 15 threads read", never "most people on Reddit". Rank themes against each other; never size a market from them ([market-research](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/market-research/SKILL.md) does that).
+- **Counts come from ranked samples.** Write "in 15 threads read", never "most people on Reddit". Rank themes against each other; never size a market from them (`market-research` (not in this plugin) does that).
 - **Separate the pain from the requested fix.** "I wish it had X" becomes the job X would do.
 - **Specific beats loud.** A detailed post with a number ("this costs us six hours a week") outweighs ten one-line agreements; one thread with 400 upvotes is still one conversation.
 - **A request for a recommendation** ("is there a tool that...") is the strongest intent a post carries. Flag a theme carried by such requests even when few threads hold it.

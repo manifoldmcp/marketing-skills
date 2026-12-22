@@ -29,12 +29,12 @@ About 160 credits for the brand and three competitors. Say the estimate before t
 
 Match the two weakest measures to what the team can do (video, writing, press, events, paid):
 
-- Press coverage and mentions: [digital-pr](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/digital-pr/SKILL.md).
+- Press coverage and mentions: `digital-pr` (not in this plugin).
 - AI answers: [ai-search](../../ai-search/SKILL.md).
-- Other people's audiences: [creators](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/creators/SKILL.md).
-- The brand's own social: [linkedin](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/linkedin/SKILL.md), [tiktok](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/tiktok/SKILL.md), [instagram](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/instagram/SKILL.md), [youtube](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/youtube/SKILL.md), with [growth-strategy](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/growth-strategy/SKILL.md) to choose among channels.
-- Paid reach: [paid-ads](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/paid-ads/SKILL.md). Broad-reach media moved share of search more than targeted media in the IPA's think tank data (2021).
-- Communities: [reddit](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/reddit/SKILL.md).
+- Other people's audiences: `creators` (not in this plugin).
+- The brand's own social: `linkedin` (not in this plugin), `tiktok` (not in this plugin), `instagram` (not in this plugin), `youtube` (not in this plugin), with `growth-strategy` (not in this plugin) to choose among channels.
+- Paid reach: `paid-ads` (not in this plugin). Broad-reach media moved share of search more than targeted media in the IPA's think tank data (2021).
+- Communities: `reddit` (not in this plugin).
 
 ## The 90 days
 

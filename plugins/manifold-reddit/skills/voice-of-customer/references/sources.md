@@ -43,7 +43,7 @@ Keep them in a separate row when the user wants to know what competitors and new
 | Doubts before buying | Google queries, "worth it" threads, comments under reviews | `seo_search_keywords`, `reddit_search_posts`, `youtube_get_comments` |
 | Consumer desire and language | TikTok and Instagram comments, YouTube tutorials | `tiktok_search_videos`, `tiktok_get_comments`, `instagram_search_posts`, `instagram_get_comments` |
 | Roles, goals, metrics | LinkedIn posts, company databases | `linkedin_search_posts`, `linkedin_get_profile`, `leads_search_people` |
-| Why people pick or leave a rival | Reviews, "switched from" threads | see [competitor-intel](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/competitor-intel/SKILL.md) |
+| Why people pick or leave a rival | Reviews, "switched from" threads | see `competitor-intel` (not in this plugin) |
 
 Defaults: business software, Reddit and YouTube; consumer products, Reddit, TikTok and Instagram; Facebook only when the user has group URLs or wants public groups found. If unsure whether a platform has the conversation, one search (1 credit) settles it.
 

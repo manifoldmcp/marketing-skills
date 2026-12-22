@@ -7,7 +7,7 @@ What the user sends each creator before they post: what to make, what to say and
 About 12 credits:
 
 - **Sponsored posts that got watched:** `tiktok_search_videos` with the niche keyword and `sort: "popular"`, `instagram_search_posts` with the niche hashtag, two pages each; keep rows with a sponsored signal, and add competitors' names as queries.
-- **How they open and sell:** `tiktok_get_transcript` or `instagram_get_transcript` on the five most-watched: the hook, when the product comes in, story, list or demo, and the ask. The hooks that work organically in the niche are the reference for creator posts; ad hooks fit UGC the user will run as ads (see [paid-ads](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/paid-ads/SKILL.md)). Say which this brief is.
+- **How they open and sell:** `tiktok_get_transcript` or `instagram_get_transcript` on the five most-watched: the hook, when the product comes in, story, list or demo, and the ask. The hooks that work organically in the niche are the reference for creator posts; ad hooks fit UGC the user will run as ads (see `paid-ads` (not in this plugin)). Say which this brief is.
 - **What the audience asks:** comments on three of those posts. The brief asks creators to answer the top three questions or objections on camera.
 
 ## What it says

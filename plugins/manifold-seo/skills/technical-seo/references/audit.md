@@ -37,7 +37,7 @@ One question: can Google crawl, render, index and understand the pages that earn
 - **No Core Web Vitals and no Lighthouse.** `high_loading_time` is the crawler's own fetch time from its own servers. For real speed, see [Core Web Vitals](core-web-vitals.md).
 - **No Google view.** The crawler is not Googlebot: it can be blocked or challenged where Googlebot is not, and the reverse. Index status and the canonical Google chose come only from Search Console.
 - **The 2MB cutoff.** `large_page_size` flags heavy pages, but whether Googlebot truncated one is not reported; check that the canonical and main content sit early in any HTML over about 1MB ([indexing](indexing.md#crawling-and-crawl-budget)).
-- **AI crawler access** (robots.txt rules for answer engines, CDN blocks, llms.txt) is a separate free check, `aeo_get_site_readiness`, read in [ai-search](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/ai-search/SKILL.md).
+- **AI crawler access** (robots.txt rules for answer engines, CDN blocks, llms.txt) is a separate free check, `aeo_get_site_readiness`, read in `ai-search` (not in this plugin).
 - Results expire after 30 days. Crawl again after fixes ship and compare counts.
 
 ## Rank and deliver

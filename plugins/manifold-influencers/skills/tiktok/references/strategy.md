@@ -4,7 +4,7 @@ When the user wants a plan rather than a check: where the account stands, what w
 
 ## Inputs
 
-Settle in one message and mark defaults. If the user has not chosen TikTok yet, settle that first with [growth-strategy](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/growth-strategy/SKILL.md).
+Settle in one message and mark defaults. If the user has not chosen TikTok yet, settle that first with `growth-strategy` (not in this plugin).
 
 - **Goal:** awareness (median views per video, the default), followers, traffic and signups, or sales.
 - **Stage:** no account, new (under about 1,000 followers), or established.
@@ -33,7 +33,7 @@ Pick two or three, and say which number made each fit:
 - **Comment answers** when the niche's comments are full of questions: each is a video, and a "reply to comment" video is a format in itself.
 - **Longer formats** when the niche's top results run over a minute and the team has a subject that holds: test against the usual length ([content](content.md#length-and-watch-time)).
 - **Creators** when nobody can be on camera, the category's brand accounts barely get views (common in B2B), or the goal needs reach faster than an account can grow: [creators](../../creators/SKILL.md).
-- **Paid** when there is budget and an organic winner to push as a Spark Ad: [paid-ads](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/paid-ads/SKILL.md).
+- **Paid** when there is budget and an organic winner to push as a Spark Ad: `paid-ads` (not in this plugin).
 
 ## The 90 days
 

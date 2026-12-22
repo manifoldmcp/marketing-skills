@@ -4,7 +4,7 @@ What Manifold has seen in its own YouTube calls. Small samples: read them as evi
 
 ## The YouTube videos Google's AI answers cite (15 October 2026)
 
-**Inputs.** Every YouTube citation in two back-to-back `aeo_run_ai_answers` runs (United States, English, all six engines) on five prompts: "best CRM for startups", "best email marketing tool for a small online store", "best project management software for agencies", "best running shoes for flat feet", "best tool to track brand visibility in AI search". Each video read with `youtube_get_video`, each channel with `youtube_get_channel`, each of the four prompts that drew a video searched once on YouTube with `since: "all"`, and three channels' latest uploads listed. 34 credits for the YouTube calls; the answer runs belong to the [ai-search](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/ai-search/SKILL.md) field notes.
+**Inputs.** Every YouTube citation in two back-to-back `aeo_run_ai_answers` runs (United States, English, all six engines) on five prompts: "best CRM for startups", "best email marketing tool for a small online store", "best project management software for agencies", "best running shoes for flat feet", "best tool to track brand visibility in AI search". Each video read with `youtube_get_video`, each channel with `youtube_get_channel`, each of the four prompts that drew a video searched once on YouTube with `since: "all"`, and three channels' latest uploads listed. 34 credits for the YouTube calls; the answer runs belong to the `ai-search` (not in this plugin) field notes.
 
 **Only Google cited YouTube.** 21 citations of 14 distinct videos, 14 from AI Overview and 7 from AI Mode; none from ChatGPT, Claude, Gemini or Perplexity. The AI visibility prompt drew no video.
 

@@ -50,4 +50,4 @@ Free, so it can run daily for a site where a lost day costs money; weekly for th
 
 Rank checks for one site go in a `google_rankings` monitor, which keeps the history and emails urgent changes. For Search Console watching and competitor positions, if the host has a scheduler (a scheduled task, a routine, cron), set the run up there; if not, say so, and the user asks again each week while the host reruns with the stored state. Store settings and history where the next run can read them (a file, a sheet, a doc, its memory), and offer a sheet the user owns, since a lost store loses the trend. If the host has an email, chat or notification tool, offer to send the change table there.
 
-For one weekly report across SEO, AI answers, mentions and competitors, see [agency](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/agency/SKILL.md).
+For one weekly report across SEO, AI answers, mentions and competitors, see `agency` (not in this plugin).

@@ -28,7 +28,7 @@ How to read what the TikTok tools return without being fooled by paid views, one
 
 - `is_ad: true` marks ads, boosted posts and paid partnerships. Rows whose caption said #ad or carried a brand's "partner" hashtag were marked in our samples, but a German caption opening "Anzeige" (ad) was not: read the caption too, in the market's language. A brand that boosts most of its posts has few organic rows left: 6 of HubSpot's 10 latest videos were marked.
 - **Keep them out of every organic median and report them in their own column.** Their views may be bought: Spark Ads run a creator's post as an ad, so the row shows paid views. A like rate far below the account's organic median (under about 1% of views where organic sits at 5% or more) is the tell.
-- An organic video that reappears in the brand's ads is a winner the brand put money behind, the strongest sign it sells. The ad side lives in [paid-ads](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/paid-ads/SKILL.md).
+- An organic video that reappears in the brand's ads is a winner the brand put money behind, the strongest sign it sells. The ad side lives in `paid-ads` (not in this plugin).
 
 ## Floors
 

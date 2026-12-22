@@ -4,7 +4,7 @@ Pages that decayed or sit on page two and three, and pairs of the site's own pag
 
 ## The evidence on refreshes
 
-- **Updating works through substance, not the date.** Google lists changing a date without substantially changing the page as a sign of search-engine-first content (helpful content guidance, October 2026), and date-only "2026" refreshes were among the patterns at the SaaS sites that lost visibility in January 2026 ([updates](google-updates.md#self-ranking-listicles-contested)). For AI answers, pages cited are far more often recently updated than recently published (see [ai-search](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/ai-search/SKILL.md)).
+- **Updating works through substance, not the date.** Google lists changing a date without substantially changing the page as a sign of search-engine-first content (helpful content guidance, October 2026), and date-only "2026" refreshes were among the patterns at the SaaS sites that lost visibility in January 2026 ([updates](google-updates.md#self-ranking-listicles-contested)). For AI answers, pages cited are far more often recently updated than recently published (see `ai-search` (not in this plugin)).
 - **Unknown:** no controlled study since 2025 measures how much a refresh lifts rankings or how long it takes. Practitioner case studies are uncontrolled and published by the people who sold the refresh. Promise the work, not a lift.
 
 ## Finding the candidates

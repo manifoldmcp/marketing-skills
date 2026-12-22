@@ -60,6 +60,6 @@ Open the one the question needs.
 
 ## Related skills
 
-- Creators to partner with, their real audience and fees: [creators](../creators/SKILL.md). TikTok ads, Spark Ads and a rival's ad library: [paid-ads](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/paid-ads/SKILL.md).
+- Creators to partner with, their real audience and fees: [creators](../creators/SKILL.md). TikTok ads, Spark Ads and a rival's ad library: `paid-ads` (not in this plugin).
 - The same short video on other platforms: [instagram](../instagram/SKILL.md) for Reels, [youtube](../youtube/SKILL.md) for Shorts and long videos. Compare views only within one platform.
-- What buyers say across Reddit, reviews and every platform's comments: [voice-of-customer](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/voice-of-customer/SKILL.md). A rival beyond TikTok: [competitor-intel](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/competitor-intel/SKILL.md). Whether TikTok is the right channel at all: [growth-strategy](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/growth-strategy/SKILL.md). A weekly watch of mentions: [brand-monitoring](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/brand-monitoring/SKILL.md).
+- What buyers say across Reddit, reviews and every platform's comments: `voice-of-customer` (not in this plugin). A rival beyond TikTok: `competitor-intel` (not in this plugin). Whether TikTok is the right channel at all: `growth-strategy` (not in this plugin). A weekly watch of mentions: `brand-monitoring` (not in this plugin).

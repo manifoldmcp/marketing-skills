@@ -30,4 +30,4 @@ Whether engines can fetch and read the site. Access does not make engines cite a
 - `js_shell` and `word_count` on `homepage` and `sample_page` show a JavaScript shell; check key pages one by one with `seo_get_page`, since one sampled page does not cover a site.
 - After the user deploys a fix, wait an hour before re-checking, or the cached result comes back.
 - Run it on a competitor too: a competitor that admits the answer crawlers the user blocks has an easy edge.
-- For crawl errors, indexing and the rest of technical SEO, see [technical-seo](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/technical-seo/SKILL.md).
+- For crawl errors, indexing and the rest of technical SEO, see `technical-seo` (not in this plugin).

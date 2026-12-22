@@ -6,7 +6,7 @@ The user's own "X vs Y", "X alternatives" and defence pages (answers to competit
 
 - **Vendor pages can rank, mostly in B2B software.** Vendor-written lists sat in the top 10 on 46% of B2B software results pages, against 3% in food and 6% in travel; publishers beat vendors in 54% of head-to-heads (Kevin Indig, Growth Memo, August 2026, 60,000 queries). 62% of vendor lists gained estimated traffic from January to August 2026.
 - **Self-ranking lists carry the risk.** The SaaS sites that lost 29% to 49% of visibility in January 2026 held many "best X" lists ranking themselves first ([updates](google-updates.md#self-ranking-listicles-contested)), and Google's AI Overviews, when they cite such a list, leave out the brand it ranks first 83% of the time (Lily Ray, September 2026). A self-ranking list tends to send AI answers to the competitors it names.
-- **These SERPs are crowded.** Reddit or YouTube appeared on 92% of results pages that held a top-10 list, and AI Overviews on 93% of B2B list-related results (Indig, August 2026). Expect fewer clicks than the volume suggests, and check whether a third-party list or thread is the better target ([link-building](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/link-building/SKILL.md) and [ai-search](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/ai-search/SKILL.md) for getting onto them).
+- **These SERPs are crowded.** Reddit or YouTube appeared on 92% of results pages that held a top-10 list, and AI Overviews on 93% of B2B list-related results (Indig, August 2026). Expect fewer clicks than the volume suggests, and check whether a third-party list or thread is the better target (`link-building` (not in this plugin) and `ai-search` (not in this plugin) for getting onto them).
 
 So: a straight two-way "X vs Y" page and an honest "X alternatives" list that includes other tools and says where each wins are both fine. A list that ranks the author first with no stated criteria or testing is not worth making.
 
@@ -14,7 +14,7 @@ So: a straight two-way "X vs Y" page and an honest "X alternatives" list that in
 
 - Per competitor, `seo_search_keywords` with `seed` set to "<competitor> alternative" and again to "<competitor> vs" (10 credits each). The default mode keeps phrases containing the seed, which catches the plural, "free", "for <use case>" and every vs pair people search.
 - `seo_get_keyword_metrics` on the phrases with the user's own name ("<product> vs <competitor>", "<product> alternatives", "<product> reviews"). Small brands often get null or tiny volume; that is normal, and null is not zero ([keyword data](keyword-data.md#volume)).
-- The competitors are the products buyers compare the user with. Ask, or take them from [competitor-intel](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/competitor-intel/SKILL.md); `seo_get_serp_competitors` returns sites that share results, mostly publishers.
+- The competitors are the products buyers compare the user with. Ask, or take them from `competitor-intel` (not in this plugin); `seo_get_serp_competitors` returns sites that share results, mostly publishers.
 
 ## What exists and who ranks
 
@@ -25,7 +25,7 @@ So: a straight two-way "X vs Y" page and an honest "X alternatives" list that in
 
 ## Rules
 
-- **Facts dated and sourced.** Current prices, plans and features for every competitor, "as of <month>", with a source for each claim. No tool reads a page's body text; take facts from the user or [competitor-intel](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/competitor-intel/SKILL.md). Never guess a price. Comparative claims carry legal risk in some markets.
+- **Facts dated and sourced.** Current prices, plans and features for every competitor, "as of <month>", with a source for each claim. No tool reads a page's body text; take facts from the user or `competitor-intel` (not in this plugin). Never guess a price. Comparative claims carry legal risk in some markets.
 - **One page per pair or phrase.** Not separate pages for "alternative" and "alternatives", and not one templated page per competitor with the names swapped ([scaled content](google-updates.md#policies-that-decide-what-not-to-build)).
 - **Keep rows the user loses.** A comparison where the author wins every row reads as an ad to buyers and to AI answers.
 - Start with phrases where a vendor page already ranks and the user has none: proven winnable.

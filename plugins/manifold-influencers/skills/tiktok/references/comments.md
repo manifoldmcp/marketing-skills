@@ -1,6 +1,6 @@
 # Mining TikTok comments
 
-The questions, objections, desires and words people use under the TikTok videos that matter. Comments are where buyers say what they doubt, in their own language. Ranking pains across Reddit, reviews and every platform belongs to [voice-of-customer](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/voice-of-customer/SKILL.md); this page is the TikTok part.
+The questions, objections, desires and words people use under the TikTok videos that matter. Comments are where buyers say what they doubt, in their own language. Ranking pains across Reddit, reviews and every platform belongs to `voice-of-customer` (not in this plugin); this page is the TikTok part.
 
 ## Picking the videos
 

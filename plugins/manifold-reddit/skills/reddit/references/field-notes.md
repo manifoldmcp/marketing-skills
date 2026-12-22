@@ -1,6 +1,6 @@
 # Field notes
 
-What Manifold has seen in its own reads of Reddit through the `reddit_*` tools. Small samples, chosen by hand: read them as evidence of how communities and the tools behave, not as Reddit-wide rates. Newest first. For Reddit's share of AI citations in Manifold's own answer runs, see [ai-search](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/ai-search/SKILL.md).
+What Manifold has seen in its own reads of Reddit through the `reddit_*` tools. Small samples, chosen by hand: read them as evidence of how communities and the tools behave, not as Reddit-wide rates. Newest first. For Reddit's share of AI citations in Manifold's own answer runs, see `ai-search` (not in this plugin).
 
 ## Twenty communities' rules (15 October 2026)
 

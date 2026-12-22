@@ -12,7 +12,7 @@ A mention check that runs every day or week and reports only what is new: posts,
 ## Settle these first
 
 - **Terms:** brand, product and founder names, the domain, common misspellings, up to 10. A short or common-word name needs the qualifier people use ("acme app", "acme.io"); test each term once and drop any whose rows are mostly about something else.
-- **Communities:** three to ten subreddits where the audience talks, chosen with [reddit](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/reddit/SKILL.md). If the user has none, `reddit_search_subreddits` on the category with `time_range: "year"` (1 credit) and propose the top five.
+- **Communities:** three to ten subreddits where the audience talks, chosen with `reddit` (not in this plugin). If the user has none, `reddit_search_subreddits` on the category with `time_range: "year"` (1 credit) and propose the top five.
 - **Platforms:** default Reddit, TikTok, YouTube and LinkedIn. Instagram only with a brand hashtag (its search is by hashtag only). Facebook only for group URLs the user supplies. X cannot be searched; say so.
 - **Own accounts:** the brand's company pages, channels and founders' profiles, so their posts are dropped. In our LinkedIn sample 3 of 10 rows for a brand were its own.
 
@@ -46,7 +46,7 @@ Two tiers keep alerts rare enough to read.
 - **Everything else goes in the digest** of the run, grouped by kind: complaint, question, comparison, recommendation, praise ([sentiment](sentiment.md)).
 - **For each row:** about the brand or a namesake; kind; reach (`score` and `comments` on Reddit, views, likes and `author_followers` elsewhere); suggested action (reply, thank, pass to support, save as a testimonial, none); source (complete window or search).
 - **Say what is complete.** Every report states "Reddit communities: complete for the window; elsewhere: best effort", and lists platforms not watched. A quiet run is one line ("no new mentions since Tuesday").
-- **Replying is the user's call.** Before suggesting a Reddit reply, the community's rules are read the way [reddit](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/reddit/SKILL.md) reads them. A monitor emails urgent changes; Manifold never posts or replies. If the host has a chat or notification tool, offer to send the digest there too.
+- **Replying is the user's call.** Before suggesting a Reddit reply, the community's rules are read the way `reddit` (not in this plugin) reads them. A monitor emails urgent changes; Manifold never posts or replies. If the host has a chat or notification tool, offer to send the digest there too.
 
 ## State and schedule
 
@@ -65,7 +65,7 @@ A `mentions` monitor's checks spend no credits; the plan sets how many monitors 
 | Weekly, quiet communities, `pages: 3`, two terms | 15 + 11 | about 26, 112 a month |
 | Reading a thread to triage | per call | 1 |
 
-Say both numbers before the schedule starts and set `max_credits` on every call. Pages and threads that rank on Google for the brand are a cheap extra: `seo_get_serp` on the brand name once a week (1 credit), comparing URLs with last week's. New linking pages show up in `seo_get_backlinks` by `first_seen`; mentions without a link are a link-building job ([link-building](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/link-building/SKILL.md)).
+Say both numbers before the schedule starts and set `max_credits` on every call. Pages and threads that rank on Google for the brand are a cheap extra: `seo_get_serp` on the brand name once a week (1 credit), comparing URLs with last week's. New linking pages show up in `seo_get_backlinks` by `first_seen`; mentions without a link are a link-building job (`link-building` (not in this plugin)).
 
 ## Without the connector
 

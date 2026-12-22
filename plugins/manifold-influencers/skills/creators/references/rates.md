@@ -34,7 +34,7 @@ Re-hire the creators whose sponsored posts beat their own median. A sponsored po
 
 ## Running posts from the creator's handle
 
-- **TikTok Spark Ads:** the brand runs a creator's organic post as an ad, with the creator's authorization code; the authorization duration is set when the code is made. A sparked video can run up to 10 minutes, and a post must be un-authorized before the creator can delete it (TikTok Ads help, updated June 2026). TikTok publishes no lift figures on that page; the [paid-ads](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/paid-ads/SKILL.md) skill owns the ad side.
+- **TikTok Spark Ads:** the brand runs a creator's organic post as an ad, with the creator's authorization code; the authorization duration is set when the code is made. A sparked video can run up to 10 minutes, and a post must be un-authorized before the creator can delete it (TikTok Ads help, updated June 2026). TikTok publishes no lift figures on that page; the `paid-ads` (not in this plugin) skill owns the ad side.
 - **Meta partnership ads** (formerly branded content ads): run from both the creator's and the brand's handles with the creator's permission, given in the app or through a partnership ad code the creator shares (Instagram Help, up to two partners per code). The post needs the paid partnership label.
 - **YouTube:** creator videos with paid promotion declared can be run as ads through Google Ads where the creator links the channel; check the current setup in Google Ads before promising it.
 - **State in the brief, before the quote:** which posts, which platforms, from whose handle, for how many days, and whether edits are allowed. Rights the brief does not name, the user does not have.

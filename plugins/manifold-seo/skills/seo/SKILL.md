@@ -63,8 +63,8 @@ Open the one the question needs.
 ## Related skills
 
 - Crawl errors, indexing, a traffic drop to diagnose, a migration: [technical-seo](../technical-seo/SKILL.md).
-- Being named and cited in AI Overviews, AI Mode and chat answers: [ai-search](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/ai-search/SKILL.md).
-- Links to the pages that need them, and getting onto third-party lists: [link-building](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/link-building/SKILL.md), [digital-pr](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/digital-pr/SKILL.md).
-- Who the competitors are and their current prices and claims: [competitor-intel](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/competitor-intel/SKILL.md). Bidding on keywords in Google Ads: [paid-ads](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/paid-ads/SKILL.md).
-- A calendar across channels and social content ideas: [growth-strategy](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/growth-strategy/SKILL.md). A weekly report for a client: [agency](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/agency/SKILL.md).
-- A business that serves an area, Maps and the local pack: [local-seo](../local-seo/SKILL.md). Products in Google Shopping and free listings: [google-shopping](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/google-shopping/SKILL.md).
+- Being named and cited in AI Overviews, AI Mode and chat answers: `ai-search` (not in this plugin).
+- Links to the pages that need them, and getting onto third-party lists: `link-building` (not in this plugin), `digital-pr` (not in this plugin).
+- Who the competitors are and their current prices and claims: `competitor-intel` (not in this plugin). Bidding on keywords in Google Ads: `paid-ads` (not in this plugin).
+- A calendar across channels and social content ideas: `growth-strategy` (not in this plugin). A weekly report for a client: `agency` (not in this plugin).
+- A business that serves an area, Maps and the local pack: [local-seo](../local-seo/SKILL.md). Products in Google Shopping and free listings: `google-shopping` (not in this plugin).

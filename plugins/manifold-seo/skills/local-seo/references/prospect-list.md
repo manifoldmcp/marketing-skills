@@ -1,6 +1,6 @@
 # Local prospect lists
 
-For an agency or freelancer selling to local businesses: a list of businesses in an area with a visible gap the agency can fix (no website, few reviews, an unclaimed profile, a weak Maps position), and the evidence to open with. Checked October 2026. The audit sent to one prospect and the pitch belong to [agency](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/agency/SKILL.md); finding the owner's email and the rules for contacting them belong to [outbound](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/outbound/SKILL.md).
+For an agency or freelancer selling to local businesses: a list of businesses in an area with a visible gap the agency can fix (no website, few reviews, an unclaimed profile, a weak Maps position), and the evidence to open with. Checked October 2026. The audit sent to one prospect and the pitch belong to `agency` (not in this plugin); finding the owner's email and the rules for contacting them belong to `outbound` (not in this plugin).
 
 ## Pick the gap first
 
@@ -32,7 +32,7 @@ The filter is the offer. Match it to what the agency sells:
 
 ## Contact and conduct
 
-- Phone, website and address on the rows are business contact details the business published. The owner's email is found from the website's domain (`leads_get_domain_emails`), with the verification rules in [outbound](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/outbound/SKILL.md); many sole traders are individuals under UK and EU law, which changes what consent cold email needs.
+- Phone, website and address on the rows are business contact details the business published. The owner's email is found from the website's domain (`leads_get_domain_emails`), with the verification rules in `outbound` (not in this plugin); many sole traders are individuals under UK and EU law, which changes what consent cold email needs.
 - Never send, call or message from here. Deliver the list and the draft openers; the agency sends.
 - Never pitch a fix that breaks Google's rules (keywords in the name, a virtual office address, review gating or bought reviews), even when a prospect asks for it.
 

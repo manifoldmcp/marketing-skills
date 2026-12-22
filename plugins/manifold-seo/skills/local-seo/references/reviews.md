@@ -36,4 +36,4 @@ How reviews affect local ranking and choice, how to earn more of them within Goo
 
 ## Reading what reviews say
 
-`maps_get_place` returns `topics` (the top 10 themes Google extracted, with mention counts; they can include a staff member's first name) and `rating_counts` (the star distribution, 1 star first), not the review text. For the text and what it says about customers' needs and objections, see [voice-of-customer](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/voice-of-customer/SKILL.md); the text itself is read by hand on the profile, signed in, or exported from the owner's dashboard.
+`maps_get_place` returns `topics` (the top 10 themes Google extracted, with mention counts; they can include a staff member's first name) and `rating_counts` (the star distribution, 1 star first), not the review text. For the text and what it says about customers' needs and objections, see `voice-of-customer` (not in this plugin); the text itself is read by hand on the profile, signed in, or exported from the owner's dashboard.

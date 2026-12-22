@@ -22,4 +22,4 @@ How the niche's best reels open and how its best captions start, sorted into pat
 - Adapt the pattern, never the words. Quoted hooks are evidence; reusing a creator's script is both copying and, since April 2026, a reach risk under the originality rules.
 - Write new hooks for the user only when asked, each on a pattern the table shows, and suggest testing two openings as Trial Reels before committing the grid.
 - Image posts ranked by raw likes favour big accounts: treat their caption hooks as weaker evidence.
-- Keep Instagram and TikTok tables apart; views compare only within one platform ([tiktok](../../tiktok/SKILL.md) holds TikTok's hooks). Hooks from Instagram ads belong to [paid-ads](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/paid-ads/SKILL.md).
+- Keep Instagram and TikTok tables apart; views compare only within one platform ([tiktok](../../tiktok/SKILL.md) holds TikTok's hooks). Hooks from Instagram ads belong to `paid-ads` (not in this plugin).

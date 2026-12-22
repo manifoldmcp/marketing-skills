@@ -60,6 +60,6 @@ Open the one the question needs.
 
 ## Related skills
 
-- The same work on other platforms: [tiktok](../tiktok/SKILL.md), [facebook](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/facebook/SKILL.md) (the same Meta Reels system and often the same buyers), [youtube](../youtube/SKILL.md).
-- Finding, sizing and vetting Instagram creators and UGC partners: [creators](../creators/SKILL.md). Meta ads on Instagram and rivals' ad libraries: [paid-ads](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/paid-ads/SKILL.md).
-- A rival beyond Instagram: [competitor-intel](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/competitor-intel/SKILL.md). Pains and objections across every source: [voice-of-customer](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/voice-of-customer/SKILL.md). Which channels to be on, content calendars and repurposing: [growth-strategy](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/growth-strategy/SKILL.md). Brand mentions over time: [brand-monitoring](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/brand-monitoring/SKILL.md).
+- The same work on other platforms: [tiktok](../tiktok/SKILL.md), `facebook` (not in this plugin) (the same Meta Reels system and often the same buyers), [youtube](../youtube/SKILL.md).
+- Finding, sizing and vetting Instagram creators and UGC partners: [creators](../creators/SKILL.md). Meta ads on Instagram and rivals' ad libraries: `paid-ads` (not in this plugin).
+- A rival beyond Instagram: `competitor-intel` (not in this plugin). Pains and objections across every source: `voice-of-customer` (not in this plugin). Which channels to be on, content calendars and repurposing: `growth-strategy` (not in this plugin). Brand mentions over time: `brand-monitoring` (not in this plugin).

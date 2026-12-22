@@ -9,7 +9,7 @@ Ask in one message; for anything unanswered use the default and say so.
 - **Goal:** what organic search should bring (default: signups from commercial and transactional keywords) and how it is measured (Search Console clicks if connected, else estimated traffic and top-10 keywords).
 - **Stage:** new site or established; `seo_get_domain_overview` answers it.
 - **Team:** who writes, and whether anyone can change templates, redirects and speed. Default: the founder writes, no developer. Pace comes from the team: one good page a week beats five thin ones.
-- **Competitors:** two or three that sell the same thing. `seo_get_serp_competitors` returns sites sharing results, often publishers; prefer the user's list or [competitor-intel](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/competitor-intel/SKILL.md).
+- **Competitors:** two or three that sell the same thing. `seo_get_serp_competitors` returns sites sharing results, often publishers; prefer the user's list or `competitor-intel` (not in this plugin).
 - **Budget:** about 160 credits for the research below; horizon 90 days.
 
 ## Baseline (about 105 credits)
@@ -37,8 +37,8 @@ Pick two to four, and say why each fits the numbers:
 - **[Content plan](content-plan.md)** then a [brief](briefs.md) per page when the gap holds clusters the site has no page for and an asset to anchor them.
 - **[Comparison pages](comparison-pages.md)** when "alternative" or "vs" phrases for the competitors have volume.
 - **Money pages** (pricing, product, top feature) below the top 3 for their keyword: the one-page checks in [quick wins](quick-wins.md#the-checks-in-order).
-- **Links** when the site's `domain_rank` sits far below competitors': it will not win their head terms this quarter. Take the long tail under its reach and send the pages that need links to [link-building](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/link-building/SKILL.md).
-- **AI answers** where `ai_overview` sits on most informational SERPs: weight commercial keywords higher here and send citation work to [ai-search](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/ai-search/SKILL.md).
+- **Links** when the site's `domain_rank` sits far below competitors': it will not win their head terms this quarter. Take the long tail under its reach and send the pages that need links to `link-building` (not in this plugin).
+- **AI answers** where `ai_overview` sits on most informational SERPs: weight commercial keywords higher here and send citation work to `ai-search` (not in this plugin).
 - **[Tracking](tracking.md)** of the 10 to 20 keywords the plan targets, from day one.
 
 What not to put in a 2026 plan: a page per keyword variant or city, self-ranking "best X" lists, date-only refreshes, or placements on big third-party sites to borrow their ranking ([policies](google-updates.md#policies-that-decide-what-not-to-build)).

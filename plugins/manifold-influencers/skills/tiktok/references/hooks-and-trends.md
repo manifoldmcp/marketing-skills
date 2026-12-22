@@ -33,4 +33,4 @@ About 28 credits for a weekly trend read on four terms, about 40 for a hook tabl
 
 - **Hooks:** pattern, what it does in a line, videos, median views, median lift, two or three hooks quoted word for word with link, author and views, spoken or caption.
 - **Trends:** trend, what it is, videos, authors, median views per day, median lift, two example links with their first line, whether it needs a song, how the user could use it, pull date.
-- Keep TikTok tables apart from Reels or Shorts tables: views compare only within one platform ([instagram](../../instagram/SKILL.md), [youtube](../../youtube/SKILL.md)). Hooks from paid TikTok ads belong to [paid-ads](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/paid-ads/SKILL.md).
+- Keep TikTok tables apart from Reels or Shorts tables: views compare only within one platform ([instagram](../../instagram/SKILL.md), [youtube](../../youtube/SKILL.md)). Hooks from paid TikTok ads belong to `paid-ads` (not in this plugin).

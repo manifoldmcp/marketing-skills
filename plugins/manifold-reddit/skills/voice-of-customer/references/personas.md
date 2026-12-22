@@ -14,7 +14,7 @@ Two to four buyer personas built from evidence, where every field is either evid
 - `leads_search_people` once per candidate title with `titles` (the full title, no `seniority`), `industries` and `locations` (12 credits a call at the default `limit` of 100). `rows_available` is how many people hold that title in the target market; the rows' `title` field shows the variants people actually use ("Revenue Operations Lead" as well as "RevOps Manager").
 - Industries must be LinkedIn's names, matched exactly: copy the `industry` string from `leads_get_company` on two of the user's customers (1 credit each).
 - To see where decision power sits, run the strongest functions once per `seniority` level (junior, senior, executive) with the bare function word as `titles` (`["Sales"]`, not `["Head of Sales"]`). `seniority` combines with `titles` into phrases ("VP Sales"), so a full title plus a seniority matches almost nothing.
-- `rows_available` compares roles with each other. It is not the number of buyers or a market size ([market-research](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/market-research/SKILL.md) sizes markets). Add up the variants of one role before comparing.
+- `rows_available` compares roles with each other. It is not the number of buyers or a market size (`market-research` (not in this plugin) sizes markets). Add up the variants of one role before comparing.
 - When managers far outnumber executives in a role, the user and the signer are different people. Write both, and say which one the message must convince.
 
 ## Hearing them
@@ -33,4 +33,4 @@ The leads tools are business databases. For a consumer product skip the sizing a
 
 Name (a role or a situation, never a made-up first name), title variants, seniority, count with the filters used, role in the purchase (decides, uses, influences, blocks), goals and what they are measured on, top pains in their words with links, objections, purchase triggers, where they talk (subreddits, LinkedIn topics, groups), and the evidence count behind the row. Mark each field evidence or inference; a field with neither says "unknown". Merge two personas that differ only in title. Add an anti-persona when the evidence shows who is loud but never buys; it goes to section 7 of `.agents/product-marketing.md`.
 
-Every quote carries its link; leave usernames out of anything the user will publish. Never contact anyone found here: a list of people in a persona belongs to [outbound](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/outbound/SKILL.md), which holds the personal-data rules.
+Every quote carries its link; leave usernames out of anything the user will publish. Never contact anyone found here: a list of people in a persona belongs to `outbound` (not in this plugin), which holds the personal-data rules.

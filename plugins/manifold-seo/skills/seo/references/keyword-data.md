@@ -46,7 +46,7 @@ Mobile position 1 was 35.7%, and 12.0% under an AI Overview.
 
 - **The top three take nearly all the clicks.** Positions 1 to 3 add up to about 34% CTR on desktop; 4 to 10 together to about 6%. A move from 8 to 5 is worth little; a move from 5 to 3 roughly triples clicks; 3 to 1 is about five times.
 - **AI Overviews halve the top of the curve.** Ahrefs found position-one CTR on informational keywords with an overview 58% below what it would have been without one (300K keywords, December 2025 against December 2023), up from 34.5% a year earlier. Seer Interactive's panel (53 brands) put organic CTR on overview queries at 2.36% in February 2026 against 3.82% without one, and found being cited in the overview roughly doubles CTR against not being cited.
-- **Clicks below volume.** Where `serp_features[]` or `features` include `ai_overview` on most of a cluster's results, expect well under half the clicks the curve above gives at the same position. Weight commercial keywords, which show overviews less, and send citation work to [ai-search](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/ai-search/SKILL.md).
+- **Clicks below volume.** Where `serp_features[]` or `features` include `ai_overview` on most of a cluster's results, expect well under half the clicks the curve above gives at the same position. Weight commercial keywords, which show overviews less, and send citation work to `ai-search` (not in this plugin).
 - **Brand queries sit on another curve.** Navigational CTR at position 1 is far higher; never mix brand and non-brand when reading a site's CTR.
 
 ## Reading `rank`

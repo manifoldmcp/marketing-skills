@@ -25,7 +25,7 @@ One type per quote:
 | Timing | "not now", "after the busy season" |
 | Status quo | "a spreadsheet does this", "we just eat the cost" |
 
-Drop complaints from people who already use a product: that is [pain points](pain-points.md), or [competitor-intel](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/competitor-intel/SKILL.md) for a named rival. Note any reply that resolved the doubt ("I worried about that too, but...") and what did it: a number, a guarantee, a trial, a story.
+Drop complaints from people who already use a product: that is [pain points](pain-points.md), or `competitor-intel` (not in this plugin) for a named rival. Note any reply that resolved the doubt ("I worried about that too, but...") and what did it: a number, a guarantee, a trial, a story.
 
 ## Rank and place
 
@@ -39,4 +39,4 @@ Drop complaints from people who already use a product: that is [pain points](pai
 
 A table: rank, objection (buyer words), type, voices, sources, Google keywords with volume, two quotes with links, what resolved it in public (or "nothing seen"), where to answer it. Mark the objections the user listed that buyers did not raise, and the ones buyers raised that the user never mentioned. Offer to write the top three and their answers into section 7 of `.agents/product-marketing.md`.
 
-Never answer in the threads from here. Turning an objection into a reply belongs to [reddit](../../reddit/SKILL.md); a talk track against one rival to [competitor-intel](https://github.com/manifoldmcp/marketing-skills/blob/main/skills/competitor-intel/SKILL.md).
+Never answer in the threads from here. Turning an objection into a reply belongs to [reddit](../../reddit/SKILL.md); a talk track against one rival to `competitor-intel` (not in this plugin).
