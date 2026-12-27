@@ -54,7 +54,7 @@ A monitor repeats a lookup on a schedule and reports what changed, such as ranki
 
 The `leads_*` tools return business contact details for named people: name, job title, employer and work email.
 
-- **Sources.** Third-party B2B contact data providers, which collect from public professional sources such as company websites and professional profiles, and verify addresses against mail servers. We name the provider for any record on request.
+- **Sources.** Two business contact data providers: [Icypeas](https://www.icypeas.com) and [Anymail Finder](https://anymailfinder.com). They collect from public professional sources such as company websites and professional profiles, and verify addresses against mail servers. We say which one a record came from on request.
 - **Legal basis.** Legitimate interests (UK GDPR Article 6(1)(f)) for business-to-business contact. You need your own lawful basis to use them.
 - **Storage.** Cached results last up to 90 days. We also keep copies of the providers' responses for analysis, with no fixed period yet.
 - **Opt-out.** If you are listed, email support@manifoldmcp.com. We remove your data from everything we hold within 30 days and tell you which provider it came from, so you can ask them to remove it too.
