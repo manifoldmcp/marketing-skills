@@ -6,12 +6,19 @@ What Manifold has seen in its own pulls for PR work, United States, English. Sma
 
 31 credits in all.
 
-**Reporter addresses at three outlets.** `leads_get_domain_emails` on techcrunch.com, martech.org and saastr.com with `department: ["communication"]` and `limit: 10` (18 credits).
+**Reporter addresses at three outlets.** `leads_get_domain_emails` on techcrunch.com, martech.org and saastr.com filtered to communication staff, ten an outlet, in October 2026. The tool then returned names, departments and sources; it now returns verified addresses only, so read these for what they say about outlets, not as a recipe.
 
 - TechCrunch returned 10 editorial rows (54 available): editors, writers, columnists, the editor-in-chief. Only 3 had a source on techcrunch.com itself seen in 2026 (the About page). The other 7 rested on scraped "tech journalist emails" lists (one from 2014), old bylines from 2018 and 2019, or, in one case, only a Google search URL; several named reporters known to have left the outlet years ago. Every row had `confidence` 82 to 85 regardless.
 - The domain was `accept_all`, so all ten addresses were unprovable by verification.
 - MarTech, a trade publication, returned only two generic addresses, `newsletters@` and `promotions@`, neither editorial. SaaStr returned none in communication.
-- Lesson: at a large outlet, filter on `sources[]` (the outlet's own page or a recent byline), not on `confidence`; at a trade outlet, go to the byline and the author page.
+- Lesson: at a large outlet, check each name against its own page or a recent byline; at a trade outlet, go to the byline and the author page.
+
+**Editors by title at five publications.** `leads_search_people` with techcrunch.com, martech.org, saastr.com, searchengineland.com and practicalecommerce.com as `company_domains` and editor, reporter and staff writer as `titles`, December 2026 (3 credits).
+
+- Six people came back: five contributing or section editors at MarTech, Search Engine Land and Practical Ecommerce, and one matched on TechCrunch whose listed company was a different one. Nobody at SaaStr.
+- `leads_get_email` found no address for any of the four editors we tried. The same tool found six of six people in full-time roles at software companies.
+- `leads_get_domain_emails` found 12 to 17 addresses at each of the two publications we asked, in under 10 seconds.
+- Lesson: contributors rarely have an address at the outlet. Reach them through their own site or profile.
 
 **News queries.** `seo_get_serp` with `depth: 20` (2 credits each).
 

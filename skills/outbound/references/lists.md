@@ -9,7 +9,7 @@ Accounts first, then the buyers at them, then an address for the few worth conta
 - **Inputs:** the ICP as company filters (or the user's domains, or a lookalike or signal list); three to six full buyer titles (the economic buyer plus one likely champion); the size (default 50 contacts, at most two per account); the exclusions (customers, open deals, people contacted, opt-outs), which the host holds.
 - **Two people per account at most** in one sequence. Five people at one company getting the same email in a week reads as spam, and they compare notes.
 - **Cut on the rows, for free.** Drop titles that only match the words ("growth investor" for "growth"), junk rows, and people whose `location` puts them in a market the user has no basis to email. Then reveal the shortlist and check the hit rate on the first 10.
-- **Small accounts with no buyer found:** the founder or a named person from `leads_get_domain_emails` with `department: ["executive"]`. A generic address is the last resort, not the default.
+- **Small accounts with no buyer found:** the founder, from `leads_search_people` with the company's domain and founder titles. A generic address from `leads_get_domain_emails` is the last resort, not the default.
 - **Batch by risk:** verified rows first, `accept_all` rows later and in small batches, and keep catch-alls and gateway domains out of the first sends from a new domain.
 - **Deliver** the CSV-ready table from [lead data](lead-data.md#handoff) with counts: accounts searched, people found, revealed, verified, credits spent. About 408 credits for 50 contacts.
 

@@ -4,17 +4,17 @@ How to find the person who can add a link, a list entry or a correction at any w
 
 ## Who to look for
 
-- **The key is the site's domain, not a job title.** Use `leads_get_domain_emails`, never `leads_search_people`, which finds people for sales by role and returns no email.
-- **The writer beats the inbox.** When the page names its author (a byline, an "about the author" box) and the host can read the page, look that person up first: the writer of the page adds a link faster than anyone else. On a publication, editors usually sit under `communication`; on a small site, the owner sits under `executive`.
+- **Two ways in, both keyed by the site's domain.** `leads_get_domain_emails` gives verified addresses with no names. `leads_search_people` with `company_domains` and `titles` gives names and roles with no address; `leads_get_email` then finds the one you want.
+- **The writer beats the inbox.** When the page names its author (a byline, an "about the author" box) and the host can read the page, look that person up first: the writer of the page adds a link faster than anyone else. On a publication, look for an editor; on a small site, the owner.
 - **Small sites often have only a generic address** (`hello@`, `editor@`, `press@`). It usually reaches the owner and is fine to use.
 
 ## Steps
 
-1. **Domain search, shortlist only.** `leads_get_domain_emails` with up to 20 domains per call, `department: ["marketing", "communication"]` and `type: "all"`. Cost: 1 credit a domain plus 30 for each domain that returns addresses, whatever the `limit`: 31 a domain with addresses. Choose in this order: a named editor or content lead with `verification_status: valid`; any named person in those departments; a generic address. If a domain has nothing in those departments, call it once more with no `department`. A domain that answers `NoData` (free) gets no further call: keep the row as "no contact found; use the site's contact page".
-2. **A named person the search missed.** `leads_get_email` with `first_name`, `last_name` and `domain`: 7 credits on a hit, 1 on `NoData`. Never retry a `NoData`. `domains[].pattern` from step 1 shows the address format, but an address built from it is unproven until step 3.
-3. **Verify the one address per site you would send to**, never the whole list: `leads_get_email_status`, 1 credit each. Drop `invalid`. Keep `accept_all` and mark it unproven (the server accepts anything, so nothing there can be proven). Keep `unknown` with a note: the mail server refused the check.
+1. **The person first, on sites big enough to have one.** `leads_search_people` with the shortlist as `company_domains` and `titles` such as "editor", "content" and "partnerships": 12 credits per 100 rows asked for, all the sites in one call. Then `leads_get_email` with the row's `first_name`, `last_name` and `company_domain`: 7 credits on a hit. Never retry a `NoData`.
+2. **The site's own address, for the rest.** `leads_get_domain_emails` with up to 20 domains per call: 1 credit a domain plus 15 for each domain that returns addresses. It returns role addresses and people's, up to 20 of each. Prefer `type: generic` rows such as `editor@` or `hello@` on a small site; a `personal` row carries no name or role, so do not guess who it is. A domain with none gets no further call: keep the row as "no contact found; use the site's contact page".
+3. **Verify only an address that came from elsewhere** (a contact page, the user's list): `leads_get_email_status`, 1 credit each. Both tools above return addresses already checked. Drop `invalid`. Keep `accept_all` and mark it unproven (the server accepts anything, so nothing there can be proven). Keep `unknown` with a note: the mail server refused the check.
 
-A typical shortlist of 20 sites costs about 620 credits for contacts and 20 for verification, more than all the research before it. Find contacts last.
+A typical shortlist of 20 sites costs about 12 credits for people, 70 for ten named contacts and 160 for the ten sites with only an address: about 240, more than most of the research before it. Find contacts last.
 
 ## Outreach evidence
 
